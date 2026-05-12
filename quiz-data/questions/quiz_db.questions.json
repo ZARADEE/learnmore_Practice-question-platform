@@ -1,0 +1,3567 @@
+﻿[{
+  "_id": {
+    "$oid": "69d467ae222c674835f0cd5d"
+  },
+  "courseId": "miscellaneous_bank",
+  "type": "SHORT_ANSWER",
+  "difficulty": "MEDIUM",
+  "score": 10,
+  "content": "111111",
+  "options": [],
+  "answer": "222222222",
+  "answerAnalysis": "",
+  "tags": [],
+  "createTime": {
+    "$date": "2026-04-07T02:10:54.424Z"
+  },
+  "updateTime": {
+    "$date": "2026-04-07T02:10:54.424Z"
+  },
+  "_class": "com.quiz.question.admin.entity.QuestionRecord"
+},
+{
+  "_id": {
+    "$oid": "69d467c8222c674835f0cd5e"
+  },
+  "courseId": "miscellaneous_bank",
+  "type": "SHORT_ANSWER",
+  "difficulty": "MEDIUM",
+  "score": 10,
+  "content": "2222222222",
+  "options": [],
+  "answer": "222222",
+  "answerAnalysis": "",
+  "tags": [],
+  "createTime": {
+    "$date": "2026-04-07T02:11:20.865Z"
+  },
+  "updateTime": {
+    "$date": "2026-04-07T02:11:20.865Z"
+  },
+  "_class": "com.quiz.question.admin.entity.QuestionRecord"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe56"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "超过long整型的数据应该如何表示？",
+  "options": [],
+  "answer": "Java中使用BigInteger表示超出long范围的整数，其内部通过数组表示任意精度整数，适合大数运算，但性能相对较低。",
+  "analysis": "Java的基本整数类型有固定范围，long最大为2^63-1。当需要处理更大的整数时，应使用BigInteger，它位于java.math包中，可以表示任意大小的整数，但运算速度较慢，需在精度和性能间权衡。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 4510,
+  "likeCount": 3,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe57"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "成员变量与局部变量的区别？",
+  "options": [],
+  "answer": "成员变量与局部变量的核心区别在于作用域和生命周期。成员变量定义在类中，作用域是整个类，随对象创建而初始化，随对象销毁而释放；局部变量定义在方法、代码块或参数中，作用域仅限所在区域，随方法/代码块执行而创建，执行结束后销毁。此外，成员变量有默认初始值，局部变量需显式初始化才能使用。",
+  "analysis": "从定义位置、作用范围、生命周期、内存分配和初始化要求五个方面进行区分。成员变量属于对象，存储在堆中；局部变量属于方法，存储在栈中。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 3537,
+  "likeCount": 3,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe58"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "创建一个对象用什么运算符？对象实体与对象引用有何不同？",
+  "options": [],
+  "answer": "创建对象使用new运算符。对象实体是存储在堆内存中的实际对象实例，包含对象的状态信息；对象引用是栈内存中指向该对象实体的变量，存储对象在堆中的地址。例如Person p = new Person();，new Person()是对象实体，p是对象引用。",
+  "analysis": "new在堆上分配内存并调用构造方法初始化对象。对象引用相当于遥控器，对象实体相当于电视，多个引用可以指向同一对象。==比较引用地址，equals()比较对象内容。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 2661,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe59"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "对象的相等和引用相等的区别",
+  "options": [],
+  "answer": "对象的相等指两个对象的内容完全一致，关注的是数据本身；引用相等指两个引用变量指向堆内存中的同一个对象实体，关注的是是否为同一实例。例如，两个Person对象都有name=\"Tom\"，则值相等；若两个引用指向同一个Person实例，则引用相等。判断方式上，多数语言用equals()判断值相等，用==判断引用相等。",
+  "analysis": "这是两个不同维度的比较。对象相等需要重写equals()方法来实现内容比较，默认equals()比较引用。引用相等直接用==，比较的是内存地址。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 2461,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5a"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "反射的应用场景?",
+  "options": [],
+  "answer": "反射广泛用于各种Java框架中，如Spring Bean管理、MyBatis实体映射、JDK动态代理、注解处理器、SPI加载机制等，支撑了Java生态中众多核心功能。",
+  "analysis": "反射允许在运行时检查类、方法、字段等信息，并动态调用。它提供了灵活性，但会带来性能开销和安全风险，通常用于框架开发而不是日常业务代码。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 2704,
+  "likeCount": 4,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5b"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "泛型的使用方式有哪几种？",
+  "options": [],
+  "answer": "泛型的使用方式主要有三种：泛型类、泛型接口和泛型方法。泛型类是在类定义时声明类型参数，使类能适配多种数据类型；泛型接口与泛型类似，在接口定义时指定类型参数，实现类需明确类型或继续保留泛型；泛型方法是在方法声明中定义类型参数，可独立于类的泛型使用，增强方法的通用性。这三种方式分别从类、接口、方法层面实现了参数化类型，提升代码复用与安全性。",
+  "analysis": "泛型本质是参数化类型，提高代码复用和类型安全。泛型类和接口在定义时声明类型参数，泛型方法在方法上声明。它们都通过类型擦除在编译时实现类型检查。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 2074,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5c"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "泛型类、泛型接口、泛型方法和通配符、边界限定的关系？",
+  "options": [],
+  "answer": "泛型类、泛型接口、泛型方法是泛型的三种核心使用形式，它们通过定义类型参数实现\"类型参数化\"；通配符（?）和边界限定（extends/super）是辅助这些形式的工具，用于灵活控制类型范围。具体来说，边界限定可直接作用于泛型类/接口的类型参数和通配符，限制类型范围；通配符则主要在使用泛型类/接口/方法时，解决不同泛型类型的兼容问题。二者结合让泛型在保证类型安全的同时更灵活。",
+  "analysis": "泛型形式负责定义类型参数，通配符和边界限定在使用时增强灵活性。extends用于上界限定（生产者），super用于下界限定（消费者），遵循PECS原则（Producer Extends, Consumer Super）。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1554,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5d"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "构造方法有哪些特点？是否可被override？",
+  "options": [],
+  "answer": "构造方法的特点主要有：名称必须与类名完全相同；没有返回值；主要用于对象初始化，在new实例化时自动调用；可通过参数列表重载。构造方法不能被override，因为重写要求子类方法与父类方法签名一致且返回值兼容，而子类构造方法名称必须与自身类名相同，无法与父类构造方法同名，自然不满足重写条件。",
+  "analysis": "构造方法不是普通方法，不能被继承，因此不能被重写。子类构造方法默认调用父类无参构造，可通过super()显式调用父类构造方法。构造方法可以重载（相同类名，不同参数列表）。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1607,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5e"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "基本类型和包装类型的区别？",
+  "options": [],
+  "answer": "基本类型是直接存值的简单类型（如int），轻量高效，无对象特性；包装类型是封装基本类型的对象（如Integer），支持null、可用于集合等对象场景，有额外内存开销。它们的核心区别是一个是值本身，一个是包装值的对象。",
+  "analysis": "基本类型是值类型，直接存储在栈中；包装类型是引用类型，对象存储在堆中。Java提供自动装箱和拆箱机制在两者间自动转换。包装类型可用于需要对象的地方，如集合框架。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1722,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ec915a8b7f4dfbb6fe5f"
+  },
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "接口和抽象类有什么共同点和区别？",
+  "options": [],
+  "answer": "接口和抽象类的共同点在于，它们都是抽象类型，无法直接实例化，都包含抽象方法来定义规范，且需通过子类或实现类具体化后才能使用，以此支持多态特性。核心区别体现在本质与设计目的上：抽象类是特殊的类，可包含普通方法、属性和构造方法，支持单继承，侧重代码复用，表达is-a的继承关系；接口是行为规范的集合，变量默认是常量，Java 8+可含默认/静态方法，类可多实现，表达can-do的能力关系，更侧重功能组合的灵活性。",
+  "analysis": "从设计目的、组成成分、继承关系和使用场景四个方面比较。抽象类用于代码复用和模板设计，接口用于定义契约和能力组合。Java 8后接口可以有默认方法，减少了与抽象类的差异。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1702,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe60"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "静态变量有什么作用？",
+  "options": [],
+  "answer": "静态变量的核心作用是让数据在程序的整个生命周期内持久存在，同时控制它的可见范围。比如在函数里定义一个静态变量，它的值会在多次函数调用之间保持住，不像普通局部变量那样每次都会重新初始化。在类里面用静态变量的话，这个变量就属于类本身，而不是某个对象实例，所有对象共享同一份数据，特别适合用来做计数器或者存储全局配置。另外，静态变量默认会自动初始化为零值，比未初始化的局部变量更安全。不过要注意，多线程环境下操作静态变量可能会有竞争问题，需要额外处理同步。",
+  "analysis": "静态变量是Java中一种特殊的变量，它的生命周期与类的生命周期相同，而不是与对象实例的生命周期相同。静态变量在内存中只有一份拷贝，被类的所有实例共享。这使得静态变量适合用于存储类级别的数据，如计数器、配置信息、共享资源等。但需要注意线程安全问题。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "static",
+    "变量"
+  ],
+  "viewCount": 1272,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe61"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "静态方法为什么不能调用非静态成员？",
+  "options": [],
+  "answer": "静态方法不能调用非静态成员，核心原因是二者所属主体和生命周期不同。静态方法属于类，在类加载时存在，不依赖对象；非静态成员属于实例，仅在对象创建后存在，依赖具体实例。静态方法缺乏指向实例的this引用，无法确定要操作哪个对象的非静态成员，因此编译器禁止这种调用。",
+  "analysis": "这是Java语言设计的一个重要原则。静态方法属于类级别，而非静态成员属于实例级别。在静态方法中，没有指向当前对象的this引用，因此无法确定要访问哪个实例的非静态成员。如果要访问非静态成员，需要先创建对象实例，然后通过实例引用访问。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "static",
+    "方法"
+  ],
+  "viewCount": 1029,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe62"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "类的构造方法的作用是什么？",
+  "options": [],
+  "answer": "类的构造方法是一种特殊方法，主要作用是在创建对象时初始化对象状态。它与类同名，无返回值，在使用new运算符创建对象时自动调用。通过构造方法，可以为对象的属性赋初始值、执行必要的初始化操作，确保对象创建后处于可用状态。例如，Person类的构造方法可初始化name和age属性，避免对象创建后属性为默认值的无效状态。",
+  "analysis": "构造方法是面向对象编程中的核心概念。每个类至少有一个构造方法（如果没有显式定义，编译器会提供一个默认的无参构造方法）。构造方法的主要职责是初始化对象的初始状态，确保对象创建后处于有效状态。构造方法可以重载，以提供不同的初始化方式。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "构造方法",
+    "面向对象"
+  ],
+  "viewCount": 982,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe63"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊动态代理的几种方式",
+  "options": [],
+  "answer": "动态代理是在运行时动态生成代理类的技术，主要用于增强目标对象功能。常见方式有JDK 动态代理、CGLIB 动态代理、字节码操作库、框架封装。不同方式各有侧重，JDK 需接口，CGLIB 支持类，字节码方式更灵活但复杂。",
+  "analysis": "动态代理是Java中实现AOP（面向切面编程）的核心技术。JDK动态代理基于接口实现，需要目标对象实现接口；CGLIB动态代理基于继承实现，可以代理没有实现接口的类；字节码操作库如ASM、Javassist提供了更底层的字节码操作能力，但使用更复杂。Spring框架等对动态代理进行了封装，提供了更便捷的使用方式。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "动态代理",
+    "设计模式"
+  ],
+  "viewCount": 1292,
+  "likeCount": 3,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe64"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊移位运算符的原理与使用",
+  "options": [],
+  "answer": "Java中的移位运算符包括<<（左移）、>>（带符号右移）和>>>（无符号右移），仅适用于整数类型。左移将二进制位左移指定位数，右侧补0，等价于乘2的n次幂；右移右移指定位数，左侧补符号位，正数补0，负数补1，等价于除2的n次幂，向下取整；无符号右移左侧始终补0，不考虑符号，适用于无符号场景。用于对二进制位进行位移操作，常用于高效的数学运算或哈希计算。",
+  "analysis": "移位运算符是位运算符的一种，直接操作整数的二进制位。左移相当于乘以2的幂，右移相当于除以2的幂（向下取整）。移位运算的效率通常高于乘除法运算，因此在性能敏感的场景中经常使用。但需要注意数值溢出和符号位的问题。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java",
+    "运算符",
+    "位运算"
+  ],
+  "viewCount": 840,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe65"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊自增自减运算符",
+  "options": [],
+  "answer": "自增（++）和自减（--）是Java中用于对变量进行加1或减1操作的单目运算符，可置于变量前如++i，或变量后如i++。前缀形式如++i会先执行自增或自减，再使用变量值；后缀形式如i++先使用变量当前值，再执行自增/减。两者均只能操作变量，不能用于常量或表达式，如5++会报错。",
+  "analysis": "自增自减运算符是Java中最常用的运算符之一。前缀形式（++i）先运算后使用，后缀形式（i++）先使用后运算。这两个运算符只能用于变量，不能用于常量或表达式。在复杂表达式中使用自增自减运算符时需要注意运算顺序，避免出现未定义的行为。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java",
+    "运算符"
+  ],
+  "viewCount": 804,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe66"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊Java的异常体系？",
+  "options": [],
+  "answer": "Java 异常体系以Throwable为根类，分为Error和Exception两大分支。Error代表系统级错误，由JVM抛出，程序通常无法处理；Exception是程序可处理的异常，又分受检异常和非受检异常。受检异常编译时强制检查，必须用try-catch或throws处理；非受检异常包括RuntimeException及其子类，通常由编程错误导致，不强制处理。异常处理通过try-catch-finally机制实现，可通过throws声明抛出异常，throw主动抛出异常，合理使用能增强程序健壮性。",
+  "analysis": "Java的异常处理机制是Java语言的重要特性，它帮助程序处理运行时错误。异常体系分为可查异常（受检异常）和不可查异常（非受检异常）。良好的异常处理能够提高程序的健壮性和可维护性。try-catch-finally是最基本的异常处理结构，throws用于声明方法可能抛出的异常，throw用于主动抛出异常。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "异常",
+    "错误处理"
+  ],
+  "viewCount": 1006,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe67"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊SPI的优缺点？",
+  "options": [],
+  "answer": "SPI的优点在于解耦接口与实现，支持动态扩展，提升系统灵活性和可插拔性，适合框架级组件的扩展场景。缺点是初始化所有实现可能带来性能开销，不支持按需加载，多线程环境下非线程安全，且实现类必须有默认无参构造函数，存在一定使用限制。",
+  "analysis": "SPI（Service Provider Interface）是Java提供的一种服务发现机制。它通过读取META-INF/services目录下的配置文件，动态加载实现类。SPI广泛应用于Java的各个领域，如JDBC、日志框架等。SPI的优点是解耦性好，扩展性强，但缺点包括性能开销、线程安全性问题等。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "SPI",
+    "设计模式"
+  ],
+  "viewCount": 1114,
+  "likeCount": 2,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe68"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "面向对象和面向过程的区别",
+  "options": [],
+  "answer": "面向对象和面向过程是两种编程范式。面向过程以过程为核心，将问题拆解为步骤，通过函数实现步骤并按顺序调用，数据和操作分离；面向对象则以对象为核心，将数据和操作封装成对象，通过对象间的交互解决问题，支持封装、继承、多态三大特性。前者适合简单、线性的问题，如脚本处理；后者适合复杂、需复用和扩展的场景，如大型应用开发。",
+  "analysis": "面向过程编程和面向对象编程是两种不同的编程范式。面向过程注重过程的顺序执行，适合解决简单、线性的问题；面向对象注重对象之间的交互，适合解决复杂、需要扩展和维护的大型系统。在实际开发中，常常结合使用两种范式。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "面向对象",
+    "编程范式"
+  ],
+  "viewCount": 833,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f14e5a8b7f4dfbb6fe69"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "面向对象三大特征",
+  "options": [],
+  "answer": "面向对象的三大特征是封装、继承和多态。封装通过隐藏对象内部细节、暴露有限接口，实现数据安全与代码模块化；继承允许子类复用父类的属性和方法，同时扩展新功能，体现层级关系与代码复用；多态则让不同子类对象对同一消息作出不同响应，通过重写和接口实现，提升代码灵活性与扩展性。三者共同支撑面向对象编程的核心思想，即模拟现实世界的实体关系与交互。",
+  "analysis": "封装、继承和多态是面向对象编程的三大基本特征。封装提高了代码的安全性和模块性；继承提高了代码的复用性；多态提高了代码的灵活性和可扩展性。这三大特征是面向对象编程的核心，是理解和设计面向对象系统的关键。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java",
+    "面向对象",
+    "封装",
+    "继承",
+    "多态"
+  ],
+  "viewCount": 1062,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6a"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "面向对象三大特征",
+  "options": [],
+  "answer": "面向对象的三大特征是封装、继承和多态。封装通过隐藏对象内部细节、暴露有限接口，实现数据安全与代码模块化；继承允许子类复用父类的属性和方法，同时扩展新功能，体现层级关系与代码复用；多态则让不同子类对象对同一消息作出不同响应，通过重写和接口实现，提升代码灵活性与扩展性。三者共同支撑面向对象编程的核心思想，即模拟现实世界的实体关系与交互。",
+  "analysis": "封装、继承和多态是面向对象编程的三大基本特征。封装提高了代码的安全性和模块性；继承提高了代码的复用性；多态提高了代码的灵活性和可扩展性。这三大特征是面向对象编程的核心，是理解和设计面向对象系统的关键。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1062,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6b"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "哪些情况下应该避免使用反射？",
+  "options": [],
+  "answer": "在追求高性能的核心逻辑中应避免反射，因其绕过编译期检查，调用效率远低于直接方法调用，会增加系统开销。涉及安全敏感场景（如权限校验）也需慎用，反射可能突破访问控制（如私有方法调用），引发安全风险。此外，当代码需要强类型约束和可读性时，反射会模糊调用关系，增加维护难度，此时应优先使用接口或泛型等编译期机制。简单场景下，若直接调用可实现功能，无需引入反射过度设计。",
+  "analysis": "反射虽然提供了强大的动态编程能力，但在某些场景下应该避免使用。主要是在性能敏感的场景、安全敏感的场景以及需要强类型约束和代码可读性的场景。反射会带来性能开销、安全风险和代码维护难度，因此在没有充分理由的情况下，应优先使用静态编译期的机制。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 796,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6c"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "如果一个类没有声明构造方法，该程序能正确执行吗？",
+  "options": [],
+  "answer": "可以。因为Java编译器会自动为其生成一个无参的默认构造方法，确保通过new类名()创建对象时能完成基础初始化，比如给成员变量赋予默认值。但如果后续显式定义了其他构造方法，默认构造会消失，此时若用无参方式创建对象则会报错。",
+  "analysis": "Java编译器会为没有显式声明构造方法的类自动生成一个默认的无参构造方法。这个默认构造方法没有任何参数，方法体为空。但是，如果类中已经定义了任何构造方法（无论是否有参数），编译器就不会再生成默认构造方法。这是Java面向对象编程中的一个重要特性。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 651,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6d"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是SPI?",
+  "options": [],
+  "answer": "SPI是Java提供的一种服务发现机制，用于实现接口与实现的解耦。它允许服务提供者通过特定规范定义接口的实现，而服务使用者无需硬编码依赖，只需通过SPI机制自动加载并使用这些实现。核心是通过在META-INF/services目录下配置接口全限定名文件，文件内容为实现类全限定名，使系统运行时动态发现并加载实现类，常见于日志框架、数据库驱动等场景。",
+  "analysis": "SPI（Service Provider Interface）是Java提供的一种服务发现机制。它通过读取META-INF/services目录下的配置文件，动态加载实现类。SPI广泛应用于Java的各个领域，如JDBC、日志框架等。SPI的优点是解耦性好，扩展性强，但缺点包括性能开销、线程安全性问题等。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 1143,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6e"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是反射？",
+  "options": [],
+  "answer": "反射是指程序在运行时可以访问、检测和修改自身状态或行为的能力。在编程中，它允许代码动态获取类型信息、创建对象实例、调用方法或访问属性，而无需在编译时确定这些操作的具体细节。反射增强了程序的灵活性和动态性，但可能带来性能开销和代码复杂度增加的问题。",
+  "analysis": "反射是Java语言的一个重要特性，它允许程序在运行时检查类、接口、字段和方法的信息，并能够动态创建对象、调用方法和访问字段。反射广泛应用于各种Java框架中，如Spring、MyBatis等，提供了极大的灵活性，但会带来性能开销和安全风险。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 971,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe6f"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是泛型？有什么作用？",
+  "options": [],
+  "answer": "泛型是Java中一种参数化类型的机制，允许在定义类、接口或方法时指定类型参数，在使用时再确定具体类型。例如List<String>表示该集合只能存储字符串。其核心作用是增强类型安全性，避免运行时类型转换错误；同时消除显式类型转换，简化代码；还能提高代码复用性，使类或方法适用于多种数据类型。",
+  "analysis": "泛型是Java 5引入的一个重要特性，它允许在定义类、接口和方法时使用类型参数。泛型的主要优点包括：提高类型安全性（编译时检查类型）、消除强制类型转换、提高代码复用性。泛型通过类型擦除在编译时实现，运行时没有泛型类型信息。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 786,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe70"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是方法的返回值？方法有哪几种类型？",
+  "options": [],
+  "answer": "方法的返回值是指方法执行后返回给调用者的数据结果。比如一个计算加法的方法int add(int a, int b)，它的返回值就是两个数相加的结果。返回值类型在方法声明时定义，可以是基本类型、对象类型，甚至是void。当方法执行到return语句时，就会立即结束并返回指定的值。如果没有返回值，也可以直接用return提前结束方法。",
+  "analysis": "方法的返回值是方法执行后返回给调用者的结果。在Java中，方法根据是否有返回值分为两大类：有返回值的方法（返回基本类型或对象类型）和无返回值的方法（返回类型为void）。方法还可以根据参数和功能进一步分类，如实例方法、静态方法、构造方法等。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 645,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe71"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是可变长参数？",
+  "options": [],
+  "answer": "可变长参数是Java等语言中允许方法接收任意数量同类型参数的语法特性，通过在参数类型后加...声明，如int...nums。调用时可传递0个、1个或多个该类型参数，方法内部将其视为数组处理，简化了多参数场景的方法定义。",
+  "analysis": "可变长参数（Varargs）是Java 5引入的特性，允许方法接收可变数量的参数。可变长参数必须是方法的最后一个参数，在方法内部被视为数组。可变长参数简化了需要处理不定数量参数的方法定义，但需要注意与重载方法的优先级问题。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 639,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe72"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是引用拷贝、深拷贝、浅拷贝？它们的区别了解吗？",
+  "options": [],
+  "answer": "引用拷贝仅复制引用地址，新老引用指向同一对象，修改相互影响；浅拷贝复制对象及基本类型属性，引用类型属性仍共享，修改引用类型会相互影响；深拷贝完全复制对象及所有嵌套引用类型，新老对象独立，修改互不干扰。",
+  "analysis": "在Java中，对象的拷贝分为引用拷贝、浅拷贝和深拷贝三种。引用拷贝只是复制引用，指向同一个对象；浅拷贝复制对象本身，但对象内部的引用类型字段指向相同的对象；深拷贝复制对象及其引用的所有对象，创建一个完全独立的副本。深拷贝和浅拷贝的选择取决于具体业务需求。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 820,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f1e05a8b7f4dfbb6fe73"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是注解？",
+  "options": [],
+  "answer": "注解是Java 5引入的元数据机制，用于为代码添加结构化标记信息。它通过@符号声明，本身不改变程序逻辑，但可被编译器、框架或运行时环境读取，实现编译检查、代码生成或运行时行为控制，是框架开发和代码规范的重要工具。",
+  "analysis": "注解（Annotation）是Java 5引入的一种元数据机制，用于为代码添加额外的信息。注解本身不影响程序的逻辑，但可以被编译器、开发工具或运行时框架读取，用于实现各种功能，如编译检查、代码生成、配置管理、AOP等。注解广泛应用于Spring、Hibernate等主流框架。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 754,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe74"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "什么是字节码？采用字节码的好处是什么？",
+  "options": [],
+  "answer": "字节码是JVM能够识别的中间指令格式，Java程序编译后生成的.class文件就是字节码。采用字节码的核心好处是实现跨平台，字节码不依赖具体操作系统和硬件，通过不同平台的JVM解释执行，实现一次编写，到处运行。此外，字节码比源代码更紧凑，执行效率高于纯解释执行，且JVM可对字节码进行安全验证，增强程序安全性，同时为JIT即时编译优化提供基础，兼顾跨平台性与执行效率。",
+  "analysis": "字节码是Java实现跨平台的核心机制。Java源代码编译成字节码后，可以在任何安装了JVM的平台上运行。字节码具有紧凑、安全、高效的特点，是Java语言的核心特性之一。JVM通过解释执行和JIT编译相结合的方式执行字节码，既保证了跨平台性，又保证了执行效率。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 675,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe75"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "通配符、边界限定是什么？",
+  "options": [],
+  "answer": "通配符（?）和边界限定是泛型中用于灵活控制类型范围的机制。通配符？代表未知类型，用于泛型变量或方法参数，解决泛型类型不兼容问题；边界限定通过extends上限和super下限限制通配符或类型参数的范围，如？extends Number>表示只能是Number及其子类，<? super Integer>表示只能是Integer及其父类。它们让泛型在保证类型安全的同时，提升了代码的灵活性和复用性。",
+  "analysis": "通配符和边界限定是Java泛型的重要组成部分。通配符?表示未知类型，边界限定通过extends和super关键字限制类型的范围。extends用于上界限定，表示类型参数是某个类的子类或该类本身；super用于下界限定，表示类型参数是某个类的父类或该类本身。这些特性使得泛型更加灵活和安全。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 600,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe76"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么不全部使用AOT编译，反而还要保留JIT或解释执行等方式？",
+  "options": [],
+  "answer": "AOT在跨平台适配等方面有局限，JIT和解释执行可弥补，二者需互补。AOT（Ahead-Of-Time）编译虽然可以提高程序启动速度，但它会限制跨平台能力，因为AOT编译是针对特定平台生成机器码。而JIT（Just-In-Time）编译和解释执行则可以在程序运行时根据当前平台进行优化，同时支持跨平台。另外，JIT编译可以根据程序运行时的信息进行动态优化，从而在某些情况下达到比AOT编译更好的性能。因此，Java采用了混合模式，既利用AOT编译提高启动速度，又利用JIT编译和解释执行来保证跨平台和运行时优化。",
+  "analysis": "AOT编译、JIT编译和解释执行各有优缺点。AOT编译可以提高程序启动速度，但缺乏灵活性；JIT编译可以根据程序运行时的信息进行优化，提高程序执行效率，但需要额外的编译时间；解释执行可以立即运行程序，但执行效率较低。Java采用混合模式，兼顾了各种方式的优点，既保证了程序的跨平台性，又提高了程序的执行效率。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 614,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe77"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么浮点数运算的时候会有精度丢失的风险？如何解决？",
+  "options": [],
+  "answer": "浮点数运算存在精度丢失风险，核心原因是计算机用二进制存储浮点数，而多数十进制小数无法精确转换为有限位二进制小数，只能近似存储，运算时误差会累积放大。使用BigDecimal替代float或double可以实现精确的小数运算，尤其适用于对精度要求极高的业务场景。",
+  "analysis": "浮点数在计算机中采用IEEE 754标准表示，由于二进制无法精确表示某些十进制小数，因此存在精度丢失问题。例如，0.1在二进制中是无限循环小数。BigDecimal类提供了任意精度的十进制运算，可以避免浮点数运算的精度问题，但性能相对较低。在金融、科学计算等对精度要求高的场景中，应使用BigDecimal。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 543,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe78"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么还要保留int类型？",
+  "options": [],
+  "answer": "保留int等基本类型是为了兼顾性能与简洁性，基本类型直接存值，开销小、运算快，适合高频数值处理；与包装类分工互补，满足不同场景需求。Java保留int等基本类型，本质是在\"面向对象特性\"与\"底层性能需求\"之间做的平衡设计。",
+  "analysis": "Java虽然是一门面向对象语言，但保留了8种基本类型（int、long、double、float、boolean、char、byte、short）。这是因为基本类型在内存占用和运算效率上优于对应的包装类。基本类型存储在栈中，而包装类是对象，存储在堆中。在性能敏感的场合，如科学计算、高频交易等，使用基本类型可以显著提高性能。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 680,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe79"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么说Java语言编译与解释并存？",
+  "options": [],
+  "answer": "Java语言编译与解释并存是因为其独特的执行机制。首先，Java源代码（.java）通过javac编译器编译成字节码（.class），这是编译过程，将高级语言转换为虚拟机可理解的中间代码。然后，Java虚拟机会解释执行字节码，将其翻译成机器码并运行。此外，现代JVM还引入即时编译技术，会将热点代码编译为本地机器码直接执行，兼顾解释执行的灵活性和编译执行的高效性。",
+  "analysis": "Java语言同时具有编译和解释两种特性。编译阶段将Java源代码编译成字节码，这个字节码是平台无关的。解释阶段由JVM解释执行字节码。现代JVM还使用JIT（Just-In-Time）编译技术，将热点代码编译成本地机器码，以提高执行效率。这种混合模式使得Java既能跨平台，又能获得接近本地代码的执行效率。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 585,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe7a"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么要有hashCode？",
+  "options": [],
+  "answer": "在Java中，hashCode()是Object类中定义的一个实例方法（函数），所有Java类都默认继承了这个方法。hashCode的核心作用是为对象提供一个哈希值，主要用于快速定位对象在哈希表中的存储位置，大幅提升集合的查找、插入、删除效率，避免对所有元素进行逐个比较。",
+  "analysis": "hashCode()方法用于返回对象的哈希码，这个哈希码用于支持哈希表数据结构（如HashMap、HashSet等）的高效操作。在哈希表中，对象的存储位置由哈希码决定，这样可以在常数时间内完成查找、插入和删除操作。如果两个对象通过equals()方法比较相等，它们的hashCode()必须相等，这是哈希表正确工作的基础。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 742,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe7b"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "为什么重写equals()时必须重写hashCode()？",
+  "options": [],
+  "answer": "重写equals()时必须重写hashCode()，原因是两者需遵循\"相等的对象必须有相等的哈希码\"，否则哈希集合会出现存储、查找异常。在基于散列的集合（如HashMap、HashSet等）中，先通过hashCode()快速定位到桶，然后再用equals()比较。如果重写equals()但不重写hashCode()，可能会导致两个相等的对象具有不同的哈希码，从而在集合中存储为两个不同的对象，违反集合的约定。",
+  "analysis": "equals()和hashCode()方法在Java中有着严格的约定：1. 如果两个对象通过equals()方法比较相等，那么它们的hashCode()值也必须相等；2. 如果两个对象通过equals()方法比较不相等，它们的hashCode()可以相等，但不推荐，因为这可能导致哈希冲突。这个约定是哈希集合（如HashMap、HashSet）正常工作的重要保证。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 731,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe7c"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "向上转型和向下转型是什么？",
+  "options": [],
+  "answer": "向上转型和向下转型是面向对象中多态的两种类型转换方式。向上转型是将子类对象赋值给父类引用，是自动完成的，目的是统一接口调用，体现多态的灵活性。向下转型则是将父类引用强制转换为子类类型，需显式声明，用于在特定场景下调用子类特有的方法，但可能因类型不匹配抛出ClassCastException，通常需先用instanceof判断。",
+  "analysis": "向上转型是安全的，因为子类对象可以当作父类对象使用，这是多态的基础。向下转型是不安全的，因为父类引用可能指向的是不相关的子类对象，因此需要使用instanceof运算符进行类型检查。向上转型和向下转型是Java实现多态的重要手段，可以增加代码的灵活性和可扩展性。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 646,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f2e35a8b7f4dfbb6fe7d"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "异常机制和错误码机制的区别",
+  "options": [],
+  "answer": "异常机制和错误码机制是两种不同的错误处理方式。异常机制以面向对象的方式封装错误信息，通过抛出和捕获异常中断正常流程并处理错误，适用于不可预期的异常情况；错误码机制通过返回特定标识表示操作结果，需调用者显式判断码值处理，常用于预期内的业务逻辑错误。前者依赖语言特性自动传播错误，后者依赖人工传递和判断，各有适用场景。",
+  "analysis": "异常机制是Java等现代编程语言提供的错误处理方式，它通过try-catch-finally结构来捕获和处理异常，可以使错误处理代码与正常业务逻辑分离，提高代码的可读性和可维护性。错误码机制是传统的错误处理方式，通过返回值表示操作结果，调用者需要检查返回值来判断是否出错。异常机制更适合处理不可预期的错误，而错误码机制更适合处理预期的业务逻辑错误。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 622,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe7e"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "重载和重写有什么区别？",
+  "options": [],
+  "answer": "重载是指同一类中定义多个方法名相同、参数列表不同的方法，与返回值无关，是编译期多态；重写是指子类定义与父类方法名、参数列表、返回值完全相同的方法，用于覆盖父类逻辑，是运行期多态。二者的核心区别在于：重载是同类同方法名不同参数，重写是父子类同方法签名。",
+  "analysis": "重载（Overloading）和重写（Overriding）是Java面向对象编程中多态的两种表现形式。重载发生在同一个类中，通过不同的参数列表实现方法的多态性；重写发生在父子类之间，子类重新定义父类的方法，实现运行时多态。重载是编译时多态，重写是运行时多态。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 688,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe7f"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "注解的解析方法有哪几种？",
+  "options": [],
+  "answer": "注解的解析方法主要有两种：编译时解析和运行时解析。编译时解析通过注解处理器在编译阶段扫描和处理注解，生成额外代码，适用于源码或编译时注解；运行时解析通过反射机制在程序运行时获取注解信息并处理，适用于运行时注解。前者依赖编译器工具，后者依赖JVM的反射API，分别对应注解不同的生命周期和使用场景。",
+  "analysis": "Java注解的解析方式取决于注解的生命周期。编译时解析通过注解处理器在编译阶段处理，可生成代码或进行代码检查；运行时解析通过Java反射API获取注解信息，常用于框架配置、依赖注入等场景。不同的解析方式适用于不同的业务需求。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 587,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe80"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "注释有哪几种形式？",
+  "options": [],
+  "answer": "Java中的注释主要有三种形式：单行注释、多行注释和文档注释。单行注释以//开头，仅注释其后的一行内容，常用于解释单行代码。多行注释以/*开头、*/结尾，可注释多行内容，适用于对代码块进行说明。文档注释以/**开头、*/结尾，用于生成API文档，可包含参数、返回值等信息，通过javadoc工具提取。",
+  "analysis": "注释是Java代码中用于解释说明的非执行部分。单行注释适合简短说明，多行注释适合详细解释代码块，文档注释用于生成技术文档。良好的注释习惯有助于提高代码可读性和可维护性，特别是文档注释可以为团队协作和API使用提供重要参考。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 556,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe81"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "字符串常量池的作用了解吗？",
+  "options": [],
+  "answer": "字符串常量池（String Pool）是JVM中专门用于存储字符串常量的内存区域，可避免重复创建相同内容的字符串，提高内存利用率与性能。",
+  "analysis": "字符串常量池是JVM在堆内存中划分的一块特殊区域，用于存储字符串字面量和通过intern()方法缓存的字符串。它的主要作用是复用相同的字符串对象，减少内存开销，提高程序性能。字符串常量池是Java字符串不可变特性的重要实现机制之一。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 625,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe82"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "字符串拼接使用+还是StringBuilder更好？",
+  "options": [],
+  "answer": "小范围、编译期常量拼接可用'+'，但频繁拼接特别是在循环中，应使用StringBuilder或StringBuffer以提升性能。",
+  "analysis": "Java中字符串拼接有多种方式：1. '+'运算符适合简单的、少量的字符串拼接，编译器会优化为StringBuilder；2. StringBuilder适合单线程环境下的频繁字符串操作，效率更高；3. StringBuffer适合多线程环境，是线程安全的。在循环中拼接字符串时，使用StringBuilder可以避免创建大量临时String对象，显著提高性能。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 616,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe83"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "字符型常量和字符串常量的区别？",
+  "options": [],
+  "answer": "字符型常量和字符串常量的核心区别在于字符常量用单引号表示单个字符，如'a'，本质是16位Unicode字符，占2字节；字符串常量用双引号表示0个或多个字符的序列，本质是String类的对象，存储在字符数组中，长度可变。",
+  "analysis": "字符常量是基本数据类型char的值，用单引号表示，如'a'、'中'；字符串常量是引用类型String的对象，用双引号表示，如\"hello\"。字符常量占2字节，字符串常量是对象，包含字符数组和长度等属性。字符常量可以与整型互相转换，字符串常量提供了丰富的操作方法。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 531,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe84"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "自动装箱与拆箱了解吗？原理是什么？",
+  "options": [],
+  "answer": "自动装箱是将基本类型转换为对应的包装类对象，拆箱则相反。底层分别调用valueOf()和xxxValue()方法实现，简化了类型转换代码。",
+  "analysis": "自动装箱和拆箱是Java5引入的特性，简化了基本类型和包装类型之间的转换。自动装箱调用包装类的valueOf()方法，如Integer.valueOf(1)；自动拆箱调用包装对象的xxxValue()方法，如intValue()。这个特性让代码更简洁，但需要注意性能问题和空指针异常，因为拆箱null值会抛出NullPointerException。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 607,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe85"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "BIO_NIO_AIO有什么区别？",
+  "options": [],
+  "answer": "BIO是传统的同步阻塞I/O模型；NIO是同步非阻塞I/O；AIO则是异步非阻塞I/O。三者在线程使用方式、资源利用效率、底层操作机制等方面均有显著差异。简单来说，BIO是等着操作完成，NIO是轮询看操作是否就绪，AIO是操作完成后告诉我。在实际开发中，Netty等框架基于NIO实现了高效的网络通信，而AIO因操作系统支持限制，应用相对较少。",
+  "analysis": "BIO（Blocking I/O）是同步阻塞模型，每个连接需要一个线程处理，适合连接数较少的场景；NIO（Non-blocking I/O）是同步非阻塞模型，通过选择器（Selector）实现多路复用，适合高并发场景；AIO（Asynchronous I/O）是异步非阻塞模型，通过回调机制处理I/O完成事件。Netty等高性能网络框架基于NIO构建，是目前主流的网络编程方案。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "网络编程"
+  ],
+  "viewCount": 786,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe86"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "continue、break和return的区别？",
+  "options": [],
+  "answer": "continue、break和return均用于控制程序流程，但作用范围和效果不同。continue仅用于循环中，跳过当前循环剩余语句，直接进入下一次循环；break可用于循环或switch，终止当前循环或switch块，执行后续代码；return用于方法中，终止当前方法执行，返回调用处。",
+  "analysis": "这三个关键字是Java流程控制的重要工具：1. continue跳过当前循环的剩余代码，继续下一次循环；2. break终止当前循环或switch语句，继续执行后续代码；3. return结束当前方法的执行，返回调用者，可以带有返回值。正确使用这些关键字可以编写出更清晰、高效的代码。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 543,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f38f5a8b7f4dfbb6fe87"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Error和Exception的区别？",
+  "options": [],
+  "answer": "Error和Exception都是Java中Throwable的子类，用于表示程序运行时的异常情况，但性质和处理方式不同。Error表示虚拟机无法处理的严重错误，例如栈溢出、内存溢出等；Exception表示程序运行过程中可以捕获并处理的问题，如空指针、数组越界等。",
+  "analysis": "Error和Exception都继承自Throwable类。Error表示系统级错误，通常由JVM或底层系统问题引起，如OutOfMemoryError、StackOverflowError等，程序一般无法恢复，不建议捕获处理。Exception表示程序运行时异常，如NullPointerException、IOException等，可以通过try-catch捕获并处理。Exception又分为检查异常（Checked Exception）和运行时异常（RuntimeException）。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 542,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe88"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "final、finally、finalize的区别",
+  "options": [],
+  "answer": "final是修饰符，可修饰类、方法、变量；finally是异常处理的代码块，与try/catch配合使用，无论是否发生异常都会执行，常用于释放资源；finalize是Object类的方法，用于对象被垃圾回收前的清理操作，由JVM调用，开发者不建议主动使用。",
+  "analysis": "final、finally、finalize是Java中三个容易混淆的概念。final用于定义不可变的元素（类、方法、变量）；finally用于确保资源释放的代码块；finalize是对象被回收前的清理方法。它们的名称相似但功能完全不同。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 587,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe89"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "finally 一定会被执行吗？",
+  "options": [],
+  "answer": "不是所有情况下都一定执行。通常情况下，只要对应的try块被执行，finally块就会执行，但存在特殊情形会导致finally不执行，例如程序未进入try块、JVM强制终止线程或系统崩溃等。",
+  "analysis": "finally块通常用于确保资源的正确释放，但它在某些特殊情况下可能不会被执行。例如，在try块之前有return语句、System.exit()被调用、JVM崩溃、线程被强制终止等情况下，finally块都不会执行。这是Java异常处理机制的一个重要细节。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 591,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8a"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "finally中改变了程序的运行状态，try-catch-finally结构会有什么影响？",
+  "options": [],
+  "answer": "在finally块中改变程序运行状态（如抛出异常、执行return语句）会影响整个try-catch-finally结构的行为。如果在finally块中抛出异常，它会覆盖try或catch块中抛出的异常；如果在finally块中执行return语句，它会覆盖try或catch块中的返回值。finally块中的代码总是会在方法返回前执行，但其异常或返回值会覆盖之前的结果。",
+  "analysis": "finally块是异常处理结构中的最后执行部分，其内部的操作具有最高优先级。如果finally块抛出异常，会覆盖try或catch块中的异常；如果finally块有return语句，会覆盖try或catch块中的返回值。因此，在finally块中应避免执行可能改变程序运行状态的操作，以免产生意外的结果。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 488,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8b"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "intern 方法有什么作用?",
+  "options": [],
+  "answer": "Java中String的intern()方法用于将字符串对象加入字符串常量池。若常量池已存在该字符串，返回池中的对象引用；若不存在，将当前字符串加入常量池并返回其引用。此方法可减少重复字符串的内存占用，通过复用常量池对象实现高效比较（如用==替代equals()）。例如new String(\"a\").intern()会返回常量池中的\"a\"，使不同堆实例可通过==判断内容相等。",
+  "analysis": "intern()方法是String类的一个重要方法，它用于将字符串对象添加到字符串常量池中。通过intern()方法，可以确保相同内容的字符串在内存中只有一份拷贝，从而节省内存空间。同时，通过intern()方法返回的字符串可以使用==运算符进行比较，提高了比较效率。但需要注意，intern()方法会增加常量池的负担，可能导致内存泄漏，因此应谨慎使用。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 510,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8c"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 是如何实现跨平台的?",
+  "options": [],
+  "answer": "Java通过字节码+JVM实现跨平台。源码编译为平台无关的字节码，再由不同操作系统上的JVM将字节码解释/编译为本地机器码执行，从而实现一次编写，到处运行。",
+  "analysis": "Java的跨平台性是其核心特性之一。Java源代码被编译成字节码（.class文件），字节码是平台无关的中间代码。Java虚拟机（JVM）负责将字节码解释执行或即时编译（JIT）成本地机器码。不同平台有相应的JVM实现，它们能够理解相同的字节码，从而实现了跨平台的能力。这种设计使得Java程序可以在任何安装了JVM的平台上运行。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 620,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8d"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 与 C++ 有何区别？",
+  "options": [],
+  "answer": "Java写的代码一次编好，到处都能跑，因为有JVM帮着适配不同系统；C++就得针对不同系统重新编译。Java里一切都得是对象，C++还能写面向过程的代码，同时Java里没指针，C++可以直接玩指针，虽然灵活但也容易出错。内存管理方面，Java不用自己操心释放，C++得手动处理，容易出问题。继承上，Java一个类只能有一个父，靠接口弥补；C++能多继承，不过容易搞复杂。总的来说，Java写起来省心，适合做企业应用；C++运行快，更适合搞系统开发、游戏这些对性能要求高。",
+  "analysis": "Java和C++是两种主流的编程语言，它们有很多不同点：1) 跨平台性：Java通过JVM实现跨平台，C++需要为不同平台重新编译；2) 编程范式：Java是纯面向对象的，C++支持面向对象和面向过程；3) 内存管理：Java有自动垃圾回收，C++需要手动管理内存；4) 指针：Java没有指针，只有引用，C++有指针；5) 继承：Java只支持单继承，通过接口实现多继承效果，C++支持多继承；6) 性能：C++通常比Java运行更快，但Java开发效率更高。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java",
+    "C++"
+  ],
+  "viewCount": 541,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8e"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 语言关键字有哪些?",
+  "options": [],
+  "answer": "Java语言有50个关键字，分为几类：数据类型（boolean、byte等）、流程控制（if、else等）、访问修饰符（public、private等）、类与对象（class、extends等）、异常处理（try、catch等）、包相关（package、import）、其他（new、this等）。注意const和goto是保留字，未使用但不可作为标识符。",
+  "analysis": "Java关键字是Java语言中具有特殊含义的保留字，不能用作标识符（如变量名、类名等）。Java的关键字包括：abstract、assert、boolean、break、byte、case、catch、char、class、continue、default、do、double、else、enum、extends、final、finally、float、for、if、implements、import、instanceof、int、interface、long、native、new、package、private、protected、public、return、short、static、strictfp、super、switch、synchronized、this、throw、throws、transient、try、void、volatile、while。const和goto是保留关键字，目前未在Java中使用。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 499,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe8f"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 支持多继承吗?",
+  "options": [],
+  "answer": "Java不支持类的多继承，因为一个类不能有多个直接父类，但通过接口支持间接的多继承效果。类的多继承可能导致菱形问题，即多个父类有同名方法时，子类无法确定继承哪个实现，Java为避免这种歧义，限制类只能单继承。而接口仅定义方法规范无实现，一个类可实现多个接口，从而间接获得多继承的灵活性，同时避免冲突。",
+  "analysis": "Java在类的继承上采用单继承模型，即一个类只能直接继承一个父类。这是为了避免多继承带来的菱形问题（diamond problem）。但Java通过接口实现了多继承的效果，一个类可以实现多个接口。接口只定义方法规范，不包含实现，因此不存在实现冲突的问题。从Java 8开始，接口可以包含默认方法（default method），这为接口提供了部分实现能力，但Java仍然通过特殊规则解决了默认方法的冲突问题。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 639,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe90"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 中的几种基本数据类型了解么?",
+  "options": [],
+  "answer": "Java有8种基本数据类型：整型（byte、short、int、long），浮点型（float、double），字符型（char）与布尔型（boolean）。它们是构建Java程序数据结构的基础。",
+  "analysis": "Java的8种基本数据类型是：1) byte：8位有符号整数，范围-128~127；2) short：16位有符号整数，范围-32768~32767；3) int：32位有符号整数，范围约-21亿~21亿；4) long：64位有符号整数；5) float：32位单精度浮点数；6) double：64位双精度浮点数；7) char：16位Unicode字符；8) boolean：布尔型，只有true和false两个值。这些基本类型是Java数据结构的基石，对应的有包装类（如Integer、Double等）用于在需要对象的场合使用。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 536,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f42e5a8b7f4dfbb6fe91"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java 中是值传递还是引用传递?",
+  "options": [],
+  "answer": "Java中只有值传递，没有引用传递。对于基本类型，传递的是变量的值的副本，方法内修改不会影响原变量。对于引用类型，传递的是对象引用地址的副本，方法内通过该地址修改对象内容会影响原对象，但无法改变原引用指向的对象。",
+  "analysis": "Java中方法参数的传递方式一直是容易混淆的概念。Java中所有参数传递都是值传递：1) 对于基本数据类型，传递的是实际值的副本，在方法内修改不会影响原始值；2) 对于引用类型，传递的是对象引用的副本（即内存地址的副本），通过这个副本可以修改原始对象的内容，但不能改变原始引用指向的对象。Java没有C++中的引用传递（&）机制，因此不会出现方法内改变调用者变量指向的情况。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 583,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe92"
+  },
+  "id": "q_001",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "Java语言有什么特点？",
+  "options": [],
+  "answer": "Java语言具有以下特点：1. 跨平台性强：采用面向对象编程思想，封装、继承、多态特性显著；通过JVM实现一次编写，到处运行；2. 安全性高：提供字节码验证等一系列安全机制；3. 具备自动垃圾回收机制，减少内存管理负担；4. 支持多线程编程，能高效处理并发任务；5. 拥有丰富的类库和API，开发效率高；6. 语法简洁严谨，易于学习和维护；7. 适用于多种场景，从移动应用到企业级系统均可开发，具有广泛的应用领域和强大的生态系统。",
+  "analysis": "Java作为一门面向对象的编程语言，其设计目标之一是让开发人员编写一次代码，在多个平台上运行。这是通过Java虚拟机（JVM）实现的，不同的平台有不同的JVM实现，但都能执行相同的字节码。Java还提供了自动内存管理和垃圾回收机制，减少了内存泄漏的风险。多线程支持使得Java适合开发并发应用。Java的类库非常丰富，涵盖了网络、数据库、图形用户界面等各个方面。这些特点使得Java成为企业级应用开发的主流选择之一。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 572,
+  "likeCount": 1,
+  "collectCount": 1,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe93"
+  },
+  "id": "q_002",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "JVM、JDK、JRE三者的区别是什么？",
+  "options": [],
+  "answer": "JVM是Java虚拟机，负责执行字节码，是跨平台的核心，本身不包含类库。JRE是Java运行时环境，包含JVM和运行Java程序必需的核心类库，能运行.class文件，但不能编译。JDK是Java开发工具包，除了包含JRE，还附带编译器、调试工具等开发工具，是开发Java程序的完整环境。简单来说，JDK用于开发，JRE用于运行，JVM是两者实现跨平台的基础，JDK包含JRE，JRE包含JVM。",
+  "analysis": "JVM、JDK和JRE是Java开发中的三个核心概念。JVM是Java虚拟机的缩写，它是Java程序运行的环境，负责将字节码解释成机器码执行。JRE是Java运行时环境，包括JVM和运行Java程序所需的核心类库。JDK是Java开发工具包，包含JRE以及开发工具（如编译器javac、调试器jdb等）。开发人员需要安装JDK来编写和编译Java程序，而只需要JRE来运行已编译的Java程序。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 632,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe94"
+  },
+  "id": "q_003",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "SPI和API有什么区别？",
+  "options": [],
+  "answer": "SPI和API的核心区别在于设计目的和使用场景：API是服务提供者提供给使用者的接口，供使用者调用；SPI是服务使用者定义的接口规范，由服务提供者实现，供使用者动态加载。简单说，API是\"提供者→使用者\"的调用接口，SPI是\"使用者→提供者\"的实现规范，前者是调用方依赖实现，后者是实现方依赖规范，方向相反。",
+  "analysis": "API（Application Programming Interface）是应用程序编程接口，通常由服务提供方定义，供客户端调用。SPI（Service Provider Interface）是服务提供者接口，通常由框架定义，由服务提供方实现，框架在运行时动态发现和加载这些实现。SPI机制实现了控制反转，是框架扩展性的重要机制。Java的SPI机制通过META-INF/services目录下的配置文件来声明服务提供者。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 646,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe95"
+  },
+  "id": "q_004",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "String类型的变量和常量做+运算时发生了什么？",
+  "options": [],
+  "answer": "String的+运算规则：全为常量时，编译期直接合并为单个常量；含非final变量时，编译期转为StringBuilder的append()操作，运行期生成堆中对象。",
+  "analysis": "Java中String的+运算符在编译时会进行优化。如果参与运算的都是字符串常量，编译器会在编译时直接拼接字符串，生成一个字符串常量。如果参与运算的包含变量（非final修饰），则编译器会将其转换为StringBuilder的append()操作，在运行时创建新的String对象。这种优化提高了字符串拼接的性能，特别是在循环中拼接字符串时，应使用StringBuilder而不是+运算符。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 570,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe96"
+  },
+  "id": "q_005",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "String为什么是不可变的？",
+  "options": [],
+  "answer": "String类设计为不可变，是为了保证安全性、提升性能、支持常量池复用。不可变性让String在多线程环境中天然安全，允许缓存哈希值优化哈希表操作，同时支撑字符串常量池实现内存复用，还能保障敏感场景的数据不被篡改，比如密码和URL。",
+  "analysis": "String的不可变性是Java设计的一个重要特性。不可变性意味着String对象创建后其值不能被修改。这带来了以下好处：1. 线程安全，无需额外的同步措施；2. 支持字符串常量池，相同的字符串可以共享，减少内存开销；3. 可以缓存哈希值，提高哈希表性能；4. 安全性，防止敏感信息被修改。String不可变的实现是通过将内部字符数组声明为final，并且不提供修改字符数组的方法。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 721,
+  "likeCount": 1,
+  "collectCount": 1,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe97"
+  },
+  "id": "q_006",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "String s1 = new String(\"abc\");创建了几个对象？",
+  "options": [],
+  "answer": "两种情况：若字符串常量池已有\"abc\"，则创建1个对象，即堆中new的String实例；若没有，则创建2个对象，即常量池中的\"abc\"和堆中实例。关键看常量池是否已存在该字符串，这是由JVM对字符串常量的复用机制决定的。",
+  "analysis": "这行代码可能创建1个或2个对象。首先，\"abc\"是一个字符串字面量，JVM会在类加载时检查字符串常量池中是否已存在\"abc\"。如果不存在，会在常量池中创建一个String对象。然后，new String(\"abc\")会在堆中创建一个新的String对象，其内容与常量池中的\"abc\"相同。如果常量池中已存在\"abc\"，则只会在堆中创建一个新的String对象。因此，总共创建的对象数量取决于字符串常量池中是否已存在\"abc\"。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 687,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe98"
+  },
+  "id": "q_007",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "String、StringBuffer、StringBuilder有何区别？",
+  "options": [],
+  "answer": "三者主要区别在于可变性、线程安全与性能：String是不可变字符串，每次修改都会创建新对象；StringBuffer是线程安全的可变字符串，通过同步方法保证线程安全但性能较低；StringBuilder是线程不安全的可变字符串，无同步开销，性能更高。",
+  "analysis": "String、StringBuffer和StringBuilder是Java中处理字符串的三个主要类。String是不可变的，任何修改操作都会创建新的String对象。StringBuffer和StringBuilder是可变的，可以在原有对象上进行修改。StringBuffer是线程安全的，它的方法都有synchronized修饰，但性能较低。StringBuilder不是线程安全的，但性能更高。在单线程环境下，推荐使用StringBuilder；在多线程环境下，如果需要进行字符串的频繁修改，可以使用StringBuffer。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 776,
+  "likeCount": 3,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe99"
+  },
+  "id": "q_008",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "String#equals()和Object#equals()有何区别？",
+  "options": [],
+  "answer": "Object#equals()比较对象地址，而String#equals()重写了该方法，比较字符串的实际内容。核心区别是比较逻辑不同，前者是引用相等，后者是内容相等。",
+  "analysis": "Object类的equals()方法默认比较两个对象的引用是否相同，即比较内存地址。String类重写了equals()方法，改为比较字符串的内容是否相同。当比较两个String对象时，equals()方法会逐个比较字符串中的字符是否相同。这是多态性的体现，子类可以重写父类的方法以提供更合适的实现。在实际编程中，比较字符串内容应使用String的equals()方法，而不是==运算符。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 652,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe9a"
+  },
+  "id": "q_009",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "throw和throws的区别？",
+  "options": [],
+  "answer": "throw和throws均用于Java异常处理但作用不同：throw是语句，在方法内部主动抛出异常对象触发异常流程；throws是方法声明修饰符，用于声明方法可能抛出的异常类型，告知调用者处理。",
+  "analysis": "throw和throws是Java异常处理中的两个关键字。throw用于在方法内部抛出一个异常对象，通常是程序检测到某种错误条件时主动抛出异常。throws用于方法声明中，表示该方法可能抛出的异常类型，调用该方法的代码需要处理这些异常（通过try-catch或继续throws）。throw是语句，而throws是方法签名的一部分。throw抛出的异常可以是检查异常或运行时异常，而throws声明的通常是检查异常。",
+  "difficulty": 1,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 875,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0f4e55a8b7f4dfbb6fe9b"
+  },
+  "id": "q_010",
+  "courseId": "java_basic_course_001",
+  "type": "SHORT_ANSWER",
+  "content": "try-catch-finally中，如果catch中return了，finally还会执行吗？",
+  "options": [],
+  "answer": "catch中return后finally仍会执行，先执行catch代码到return语句，再执行finally块，最后完成catch的return返回，finally执行具强制性以保证资源释放等操作。",
+  "analysis": "在try-catch-finally结构中，finally块通常会被执行，即使在catch块中有return语句。执行流程是：1. 执行try块中的代码，如果发生异常，跳转到匹配的catch块；2. 执行catch块中的代码，直到遇到return语句；3. 计算return表达式的值（但此时不返回）；4. 执行finally块中的代码；5. 最后返回之前计算好的return值。唯一能阻止finally执行的情况是System.exit()被调用，或者线程被强制终止。这种机制确保了资源的正确释放。",
+  "difficulty": 2,
+  "tags": [
+    "Java基础",
+    "Java"
+  ],
+  "viewCount": 509,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fe9c"
+  },
+  "id": "q_001",
+  "courseId": "computer_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "关于世界上第一台电子计算机ENIAC的叙述中，错误的是（）。",
+  "options": [
+    {
+      "key": "A",
+      "content": "ENIAC是1946年在美国诞生的"
+    },
+    {
+      "key": "B",
+      "content": "它主要采用电子管和继电器"
+    },
+    {
+      "key": "C",
+      "content": "它是首次采用存储程序和程序控制自动工作的电子计算机"
+    },
+    {
+      "key": "D",
+      "content": "研制它的主要目的是用来计算弹道"
+    }
+  ],
+  "answer": "C",
+  "analysis": "ENIAC采用插板编程，程序存储功能由后续的EDVAC和EDSAC实现，因此C选项错误。ENIAC是世界上第一台通用电子计算机，于1946年在美国诞生，主要用于弹道计算，采用了约18000个电子管和1500个继电器。",
+  "difficulty": 1,
+  "tags": [
+    "计算机基础",
+    "计算机历史",
+    "ENIAC"
+  ],
+  "viewCount": 1250,
+  "likeCount": 15,
+  "collectCount": 8,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fe9d"
+  },
+  "id": "q_002",
+  "courseId": "computer_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "世界上公认的第一台电子计算机诞生在（）。",
+  "options": [
+    {
+      "key": "A",
+      "content": "中国"
+    },
+    {
+      "key": "B",
+      "content": "美国"
+    },
+    {
+      "key": "C",
+      "content": "英国"
+    },
+    {
+      "key": "D",
+      "content": "日本"
+    }
+  ],
+  "answer": "B",
+  "analysis": "世界上公认的第一台电子计算机是ENIAC，由美国宾夕法尼亚大学于1945年研制完成，1946年正式公布。其他选项国家当时未研发出同类计算机。",
+  "difficulty": 1,
+  "tags": [
+    "计算机基础",
+    "计算机历史",
+    "ENIAC"
+  ],
+  "viewCount": 987,
+  "likeCount": 12,
+  "collectCount": 6,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fe9e"
+  },
+  "id": "q_003",
+  "courseId": "computer_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "世界上公认的第一台电子计算机诞生的年代是（）。",
+  "options": [
+    {
+      "key": "A",
+      "content": "20世纪30年代"
+    },
+    {
+      "key": "B",
+      "content": "20世纪40年代"
+    },
+    {
+      "key": "C",
+      "content": "20世纪80年代"
+    },
+    {
+      "key": "D",
+      "content": "20世纪90年代"
+    }
+  ],
+  "answer": "B",
+  "analysis": "世界上公认的第一台电子计算机为ENIAC，诞生于1945年（完成）并于1946年正式公布，属于20世纪40年代。选项A对应的20世纪30年代计算机技术处于机电阶段，未进入电子计算机时代；选项C、D对应时间远晚于实际发明时间。",
+  "difficulty": 1,
+  "tags": [
+    "计算机基础",
+    "计算机历史",
+    "ENIAC"
+  ],
+  "viewCount": 876,
+  "likeCount": 8,
+  "collectCount": 4,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fe9f"
+  },
+  "id": "q_004",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026·泸州模拟）1935年教育家张伯苓提出的三个问题：你是中国人吗？你爱中国吗？你愿意中国好吗？在民族存亡之际，'爱国三问'振聋发聩。总书记强调：'这三个问题是历史之问，更是时代之问，我们要一代一代问下去、答下去'。作为新时代青年答好'爱国三问'应（   ）\n①砥砺前行，为全面建成小康社会而接续奋斗\n②苦练本领，在攻坚克难中勇于担当时代责任\n③坚定信念，筑牢中国特色社会主义远大理想\n④锤炼修为，树立和践行社会主义核心价值观",
+  "options": [
+    {
+      "key": "A",
+      "content": "①③"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "②④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "全面建成小康社会在2020年已经实现，当前我们致力于全面建设社会主义现代化国家，①排除。\n你是中国人吗？你爱中国吗？你愿意中国好吗？'爱国三问'振聋发聩，是历史之问，更是时代之问，我们要一代一代问下去、答下去，这需要新时代青年苦练本领，在攻坚克难中勇于担当时代责任，锤炼修为，树立和践行社会主义核心价值观，有助于增强爱国情感，答好'爱国三问'，②④正确。\n坚定信念，应筑牢共产主义远大理想，中国特色社会主义是共同理想，③错误。\n故答案为：D。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "爱国三问",
+    "思想政治教育"
+  ],
+  "viewCount": 1345,
+  "likeCount": 18,
+  "collectCount": 12,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea0"
+  },
+  "id": "q_005",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026·泸州模拟）恩格斯指出：'现代社会主义，就其内容来说，首先是对现代社会中普遍存在的有财产者和无财产者之间、资本家和雇佣工人之间的阶级对立以及生产中普遍存在的无政府状态这两个方面进行考察的结果。'这一论述（   ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "找到了社会变革的正确途径和坚定力量"
+    },
+    {
+      "key": "B",
+      "content": "深刻揭示了科学社会主义产生的现实根源"
+    },
+    {
+      "key": "C",
+      "content": "从正义、理性等原则出发批判了资本主义的弊端"
+    },
+    {
+      "key": "D",
+      "content": "表明阶级对立和无政府状态是现代社会主义的内容"
+    }
+  ],
+  "answer": "B",
+  "analysis": "题中恩格斯的论述并未强调社会变革的正确途径是无产阶级革命，也没有涉及社会变革的坚定力量是无产阶级，A排除。恩格斯指出现代社会主义是对现代社会中普遍存在的有财产者和无财产者之间、资本家和雇佣工人之间的阶级对立以及生产中普遍存在的无政府状态这两个方面进行考察的结果，这深刻揭示了科学社会主义产生的现实根源，B正确。\n空想社会主义从正义、理性等原则出发批判了资本主义的弊端，材料反映的是恩格斯的论述，C排除。\n恩格斯指出现代社会主义是对现代社会中普遍存在的有财产者和无财产者之间、资本家和雇佣工人之间的阶级对立以及生产中普遍存在的无政府状态这两个方面进行考察的结果，而不是说阶级对立和无政府状态是现代社会主义的内容，D排除。\n故答案为：B。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "科学社会主义",
+    "恩格斯"
+  ],
+  "viewCount": 1210,
+  "likeCount": 15,
+  "collectCount": 10,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea1"
+  },
+  "id": "q_006",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026·柳州模拟）马克思、恩格斯在《共产党宣言》中指出：'共产主义革命就是同传统的所有制关系实行最彻底的决裂；毫不奇怪，它在自己的发展进程中要同传统的观念实行最彻底的决裂。'这一论断揭示了共产主义革命的根本方向。在中国特色社会主义的实践中，中国共产党对这一思想进行了符合国情和时代的创造性运用。下列理解能正确诠释这种'创造性运用'的是（   ）\n①'同传统的观念实行最彻底的决裂'应置于首要位置，持续强化意识形态领域建设\n②'最彻底的决裂'是最终结果，当前阶段的核心任务是解放和发展生产力\n③所有制领域的'最彻底的决裂'就是在发展中不断调整和完善社会主义生产关系\n④深刻把握'决裂'的长期性与过程性，是对传统文化坚持'守正创新'而非简单否定",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "'同传统的观念实行最彻底的决裂'并非要将意识形态建设置于'首要位置'，我国的首要任务是发展生产力，意识形态建设是为经济基础服务的，①错误；\n'最彻底的决裂'是一个历史过程，而非'最终结果'；当前阶段的核心任务是高质量发展，而不是简单的'解放和发展生产力'，②错误；\n所有制领域的'最彻底的决裂'，在中国特色社会主义实践中，体现为在发展中不断调整和完善社会主义生产关系，以适应生产力的发展，我们深刻把握'决裂'的长期性与过程性，对传统文化坚持'守正创新'，即批判继承、推陈出新，而非简单否定，③④正确。\n故答案为：D。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "共产党宣言",
+    "中国特色社会主义"
+  ],
+  "viewCount": 1189,
+  "likeCount": 13,
+  "collectCount": 9,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea2"
+  },
+  "id": "q_007",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026高三下黔东南开学考）习近平总书记强调：尽管我们所处的时代同马克思所处的时代相比发生了巨大而深刻的变化，但从世界社会主义500年的大视野来看，我们依然处在马克思主义所指明的历史时代。这是因为马克思主义（  ）\n①从根本上影响着社会发展的历程  ②揭示了人类社会发展的一般规律\n③能够随着社会实践不断创新发展  ④实现了社会主义从空想到科学的飞跃",
+  "options": [
+    {
+      "key": "A",
+      "content": "①③"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "②④"
+    }
+  ],
+  "answer": "C",
+  "analysis": "生产力与生产关系的矛盾运动从根本上影响着社会发展的历程①说法错误；我们依然处在马克思主义所指明的历史时代，这是因为马克思主义揭示了人类社会发展的一般规律，能够随着社会实践不断创新发展，②③符合题意；唯物史观和剩余价值学说奠定了科学社会主义的理论基石，实现了社会主义从空想到科学的飞跃，④不是我们依然处在马克思主义所指明的历史时代的原因，④不符合题意。\n故答案为：C。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "马克思主义",
+    "科学社会主义"
+  ],
+  "viewCount": 1123,
+  "likeCount": 11,
+  "collectCount": 8,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea3"
+  },
+  "id": "q_008",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026高一下·钦州开学考）习近平总书记在2026年新年贺词中寄语：'山海寻梦，不觉其远；前路迢迢，阔步而行。'激励亿万人民为梦想奋斗、为幸福打拼。下列关于中国梦的表述，不正确的是（   ）\n①中国梦也同世界人民的梦想息息相通\n②实现伟大梦想必须推进党的建设新的伟大工程\n③2035年我国将全面建成社会主义现代化强国\n④中国梦是我国取得一切成绩和进步的根本原因",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①③"
+    },
+    {
+      "key": "C",
+      "content": "②④"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "本题属于逆向选择题，要求选择不正确的选项：\n中国梦也同世界人民的梦想息息相通，实现伟大梦想必须推进党的建设新的伟大工程，说法正确，但不符合题意要求，①②不符合题意；\n到2035年，基本实现社会主义现代化，到本世纪中叶，全面建成社会主义现代化强国，说法错误但符合题意要求，③符合题意；\n改革开放以来我国取得的一切成绩和进步的根本原因，归结起来就是中国共产党带领全国人民，开辟了中国特色社会主义道路，形成了中国特色社会主义理论体系，确立了中国特色社会主义制度，发展了中国特色社会主义文化，说法错误但符合题意要求，④符合题意。\n故答案为：D。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "中国梦",
+    "社会主义现代化"
+  ],
+  "viewCount": 1098,
+  "likeCount": 10,
+  "collectCount": 7,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea4"
+  },
+  "id": "q_009",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026高一下·钦州开学考）党的十九届六中全会提出的'十个明确'战略思想和创新理念，集中涵盖了新时代我国发展和我们党执政面临的重大理论与实践问题。'十个明确'（   ）\n①全面具体地总结了十八大以来党和国家各项事业的伟大成就\n②为实现中华民族伟大复兴中国梦提供了'路线图'和'方法论'\n③集中反映着党对科学社会主义在当今时代的理论思考和理论贡献\n④是习近平新时代中国特色社会主义思想最为核心关键的组成部分",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "'十五个方面成就'全面总结了十八大以来党和国家各项事业的伟大成就，①错误；'十四个坚持'为实现中华民族伟大复兴中国梦提供了'路线图'和'方法论'，②错误；'十个明确'战略思想和创新理念，集中涵盖了新时代我国发展和我们党执政面临的重大理论与实践问题，集中反映着党对科学社会主义在当今时代的理论思考和理论贡献，是习近平新时代中国特色社会主义思想最为核心关键的组成部分，③④正确。故答案为：D。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "习近平新时代中国特色社会主义思想",
+    "十个明确"
+  ],
+  "viewCount": 1054,
+  "likeCount": 9,
+  "collectCount": 6,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fc625a8b7f4dfbb6fea5"
+  },
+  "id": "q_010",
+  "courseId": "political_science_101",
+  "type": "SINGLE_CHOICE",
+  "content": "（2026高一下·钦州开学考）马克思在《资本论》中形容'工人的个人消费，只不过是维持自己的劳动力的运转，这同役畜要吃饲料，机器要上油一样，已成为再生产过程的第一个要素。' 随着剥削的加重，为经济危机的爆发埋下了伏笔。下列分析正确的是（   ）\n①资本家在生产中占有了雇佣工人创造的全部价值\n②经济危机是资本主义社会始终都无法克服的痼疾\n③资产阶级和无产阶级对立是没有任何办法解决的\n④生产资料的私有制是工人阶级被剥削的根本所在",
+  "options": [
+    {
+      "key": "A",
+      "content": "①③"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "②④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "材料指出工人个人消费仅维持劳动力运转，说明资本家占有了雇佣工人创造的剩余价值，而非全部价值，①错误；材料强调剥削加重为经济危机埋下伏笔，表明经济危机是资本主义社会基本矛盾尖锐化的产物，始终无法克服，②正确；通过无产阶级革命和建立社会主义制度，可以解决阶级对立问题，因此，这种对立在资本主义框架下无法解决，但可以通过社会变革解决，③错误；\n材料中'剥削'直接指向生产资料私有制，该制度使资本家无偿占有剩余价值，是工人阶级被剥削的根本所在，④正确。\n故答案为：D。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "马克思主义政治经济学",
+    "资本论"
+  ],
+  "viewCount": 1187,
+  "likeCount": 14,
+  "collectCount": 11,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6fea6"
+  },
+  "id": "q_001",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 在中国人民和中华民族的伟大觉醒中，在马克思列宁主义同中国工人运动的紧密结合中，中国共产党应运而生。中国共产党的诞生（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "使中国人民在斗争中有了主心骨"
+    },
+    {
+      "key": "B",
+      "content": "成为了决定当代中国命运的关键一招"
+    },
+    {
+      "key": "C",
+      "content": "实现了中国历史上最广泛而深刻的社会变革"
+    },
+    {
+      "key": "D",
+      "content": "实现了中国从封建专制政治向人民民主的伟大飞跃"
+    }
+  ],
+  "answer": "A",
+  "analysis": "中国共产党的诞生，是中国历史上开天辟地的大事变，从此，中国人民在斗争中就有了主心骨，A正确；改革开放成为了决定当代中国命运的关键抉择，B错误；顺利实现对生产资料私有制的社会主义改造，在中国建立起社会主义制度，实现了中国历史上最为广泛而深刻的社会变革，C错误；中华人民共和国成立实现了中国从封建专制政治向人民民主的伟大飞跃，D错误。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "历史",
+    "中国共产党",
+    "新民主主义革命的性质"
+  ],
+  "viewCount": 856,
+  "likeCount": 12,
+  "collectCount": 8,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6fea7"
+  },
+  "id": "q_002",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 1956年9月，中国共产党第八次全国代表大会在北京召开，这是我们党在新中国成立后第一次举行的全国代表大会，其历史任务是总结七大以来的历史经验和成就，团结全党，团结国内外一切可以团结的力量，为了建设一个伟大的社会主义中国而奋斗。由此可知，这次会议上可能提到的问题有（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①③"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "D",
+  "analysis": "1978年党的十一届三中全会做出改革开放的战略决策，①不符合题意；2017年党的十九大报告指出，中国特色社会主义进入新时代，②不符合题意；1956年9月，中国共产党第八次全国代表大会在北京召开，这次会议上可能提到的问题有，国内主要矛盾转变为人民对经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾，生产资料私有制的社会主义改造完成，我国开始进入全面的大规模的社会主义建设时期，③符合题意。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "历史",
+    "中共八大",
+    "三大改造后，我国社会的主要矛盾和主要任务"
+  ],
+  "viewCount": 743,
+  "likeCount": 9,
+  "collectCount": 6,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6fea8"
+  },
+  "id": "q_003",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 中国共产党人始终坚持实践第一的观点，坚持在实践中探索前行，并在实践中进行理论创新，将马克思主义与中国实践相结合，产生了理论飞跃，创立了中国特色社会主义理论体系。下列理论不属于该体系的是（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "毛泽东思想"
+    },
+    {
+      "key": "B",
+      "content": "邓小平理论、科学发展观"
+    },
+    {
+      "key": "C",
+      "content": "\"三个代表\"重要思想"
+    },
+    {
+      "key": "D",
+      "content": "习近平新时代中国特色社会主义思想"
+    }
+  ],
+  "answer": "A",
+  "analysis": "本题属于逆向选择题，要求选择下列理论不属于中国特色社会主义理论体系的是，因此，中国特色社会主义理论体系包括邓小平理论、科学发展观、\"三个代表\"重要思想、习近平新时代中国特色社会主义思想，毛泽东思想不属于中国特色社会主义理论体系，A符合题意BCD不符合题意。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "中国特色社会主义理论体系",
+    "中国特色社会主义道路、理论、制度、文化及其之间的关系"
+  ],
+  "viewCount": 921,
+  "likeCount": 11,
+  "collectCount": 7,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6fea9"
+  },
+  "id": "q_004",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 习近平总书记指出，实现中华民族伟大复兴的中国梦，是中华民族近代以来最伟大的梦想。作为新时代青年，应深刻理解中国梦的内涵并为之奋斗。以下选项中，对中国梦的核心内涵与青年责任表述完全正确的是（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "中国梦的本质是实现“两个一百年”奋斗目标，青年应努力学习科学文化知识，提升个人综合素质"
+    },
+    {
+      "key": "B",
+      "content": "中国梦的本质包括国家繁荣、民族团结、生活幸福，青年要勇于创新创业，积极服务社会"
+    },
+    {
+      "key": "C",
+      "content": "中国梦的本质是实现社会主义现代化，青年应投身国家建设，推动经济持续健康发展"
+    },
+    {
+      "key": "D",
+      "content": "中国梦的本质是国家富强、民族振兴、人民幸福，青年应坚定理想信念、担当时代责任、勇于砥砺奋斗"
+    }
+  ],
+  "answer": "D",
+  "analysis": "“两个一百年”是实现中国梦的阶段性目标，而非本质内涵，A错误；“国家繁荣、民族团结、生活幸福”表述不完整，“民族团结”是民族复兴的内容之一，但非本质概括，B错误；“实现社会主义现代化”是路径而非本质，C错误；中国梦的本质是国家富强、民族振兴、人民幸福，青年应坚定理想信念、担当时代责任、勇于砥砺奋斗，D正确。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "中国梦",
+    "中国梦的本质",
+    "实现中国梦的要求"
+  ],
+  "viewCount": 889,
+  "likeCount": 10,
+  "collectCount": 9,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6feaa"
+  },
+  "id": "q_005",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 原始社会亦称“原始公社”、“原始共产主义社会”，是人类历史上第一个社会形态。以下对原始社会的正确认识有（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "原始社会是人类社会发展的最初阶段、最低阶段"
+    },
+    {
+      "key": "B",
+      "content": "原始社会金属工具得到广泛使用"
+    },
+    {
+      "key": "C",
+      "content": "原始社会没有剥削、没有压迫，是理想的“黄金时代”"
+    },
+    {
+      "key": "D",
+      "content": "原始社会人类进入了文明时代"
+    }
+  ],
+  "answer": "A",
+  "analysis": "原始社会是人类社会发展的最初阶段、最低阶段，A正确；原始社会主要使用石器（旧石器时代和新石器时代），金属工具（青铜器、铁器）的使用意味原始社会的解体和阶级社会的产生，B错误；原始社会没有剥削、没有压迫但生产力水平却极端低下，原始社会还没有摆脱野蛮的状态并不是人类的理想社会，并不是理想的“黄金时代”，C错误；奴隶社会代替原始社会，人类进入文明时代，D错误。",
+  "difficulty": 2,
+  "tags": [
+    "历史",
+    "政治",
+    "原始社会",
+    "原始社会生产力、生产关系的特点"
+  ],
+  "viewCount": 712,
+  "likeCount": 8,
+  "collectCount": 5,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6feab"
+  },
+  "id": "q_006",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) “九天阊阖开宫殿，万国衣冠拜冕旒。”唐代王维在诗中歌颂了唐都长安繁华，作为政治、经济、文化的中心，是唐代精神文化的集中体现和高度浓缩，是生产力发展的结果。下列描述属于当时生产关系状况的是（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①④"
+    },
+    {
+      "key": "C",
+      "content": "②③"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "A",
+  "analysis": "唐代农民有一定人身自由，能自主劳动，体现封建社会中人们在生产中的地位和关系，属于生产关系，①正确；农民拥有劳动工具甚至少量土地，涉及生产资料所有制及分配，属于生产关系，②正确；“完全依附于地主、毫无人身自由”不符合唐代农民（封建社会）的实际状况，封建社会农民人身依附关系较奴隶社会有所松弛，“完全依附、毫无人身自由”更符合奴隶社会的特征，③错误；铁制农具使用和耕作技术进步属于生产力范畴，④错误。",
+  "difficulty": 2,
+  "tags": [
+    "历史",
+    "政治",
+    "唐代",
+    "封建社会生产关系的特点"
+  ],
+  "viewCount": 698,
+  "likeCount": 7,
+  "collectCount": 4,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6feac"
+  },
+  "id": "q_007",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 马克思的剩余价值学说揭示了资本主义运行的特殊规律，揭示了资本家剥削工人的秘密。下列对于资本主义剥削的特点的理解，正确的是（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "资本家强制工人劳动并占有工人劳动创造的全部产品"
+    },
+    {
+      "key": "B",
+      "content": "资本家占有绝大部分土地是资产阶级剥削工人的基础"
+    },
+    {
+      "key": "C",
+      "content": "资本家无偿占有工人劳动创造的剩余价值"
+    },
+    {
+      "key": "D",
+      "content": "“一无所有”的工人获得出卖劳动力的工资是一场市场平等交易"
+    }
+  ],
+  "answer": "C",
+  "analysis": "剩余价值学说从经济学角度揭示了剩余价值的来源，揭示了资本家剥削工人的秘密，揭示了无产阶级与资产阶级利益的根本对立，A错误C正确；在封建社会，封建土地所有制是地主阶级剥削农民的基础；资本家占有一切生产资料，失去生产资料的劳动者不得不出卖自己的劳动力，受雇于资本家，成为雇佣工人，B错误；资本家在生产过程中占有工人创造的剩余价值，工人获得出卖劳动力的工资不是市场平等交易，D错误。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "马克思主义政治经济学",
+    "剩余价值学说",
+    "资本主义社会生产关系的特点"
+  ],
+  "viewCount": 945,
+  "likeCount": 13,
+  "collectCount": 10,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6fead"
+  },
+  "id": "q_008",
+  "courseId": "political_history_101",
+  "type": "SINGLE_CHOICE",
+  "content": "(2026高一下·钦州开学考) 中国式现代化理论，是党的二十大的一个重大理论创新，是科学社会主义的最新重大成果。以下关于科学社会主义说法正确的是（ ）",
+  "options": [
+    {
+      "key": "A",
+      "content": "①②"
+    },
+    {
+      "key": "B",
+      "content": "①③"
+    },
+    {
+      "key": "C",
+      "content": "②④"
+    },
+    {
+      "key": "D",
+      "content": "③④"
+    }
+  ],
+  "answer": "A",
+  "analysis": "中国式现代化理论是科学社会主义的最新成果，说明科学社会主义在二十世纪的中国焕发出强大生机活力，①符合题意；唯物史观和剩余价值学说揭示了人类社会发展规律和资本主义本质，为科学社会主义创立奠定了理论基石，②符合题意；工人阶级作为独立政治力量登上历史舞台的标志是欧洲三大工人运动，③说法错误；空想社会主义主张阶级调和，反对阶级斗争，④说法错误。",
+  "difficulty": 2,
+  "tags": [
+    "政治",
+    "科学社会主义",
+    "中国式现代化",
+    "科学社会主义的理论基石",
+    "社会主义的实践"
+  ],
+  "viewCount": 802,
+  "likeCount": 9,
+  "collectCount": 8,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6feae"
+  },
+  "id": "q_009",
+  "courseId": "computer_science_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis可以做消息队列吗？什么时候能用Redis做消息队列？",
+  "options": [],
+  "answer": "Redis可以做消息队列。它通过List、Pub/Sub、Stream等结构实现消息队列功能。适合用Redis做消息队列的场景：一是轻量级消息传递，如简单通知、日志收集等；二是对消息可靠性要求不高，允许偶尔丢失；三是需要低延迟、高吞吐量的临时队列场景；四是已有Redis集群，想减少组件依赖时。但需注意，Redis并非专业消息队列，不适合强事务、持久化要求极高的核心业务场景。",
+  "analysis": "该问题探讨了Redis在消息队列场景下的应用。虽然Redis并非专门设计的消息队列（如RabbitMQ, Kafka），但其提供的数据结构（如List的LPUSH/BRPOP操作）和功能（如Pub/Sub的发布订阅，Stream的消费者组）使其能够胜任一些特定的、对可靠性要求不高的消息传递任务。选择时需要权衡其性能优势与功能限制。",
+  "difficulty": 2,
+  "tags": [
+    "计算机",
+    "Redis",
+    "消息队列",
+    "场景设计",
+    "中间件"
+  ],
+  "viewCount": 6541,
+  "likeCount": 4,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fe385a8b7f4dfbb6feaf"
+  },
+  "id": "q_010",
+  "courseId": "computer_science_101",
+  "type": "SHORT_ANSWER",
+  "content": "除了Redis实现分布式锁，还有哪些方案可以实现分布式锁？各有什么优缺点？",
+  "options": [],
+  "answer": "Redis性能高，并被最广泛应用，最为推荐；数据库如MySQL优势在于不依赖额外组件，缺点是性能差；ZooKeeper可靠但性能低；Etcd强一致但部署复杂；Consul集成服务发现但性能一般；在具体开发工作中，我们需要根据场景选择合适方案。",
+  "analysis": "该问题对比了实现分布式锁的多种主流方案。选择时需综合考虑一致性要求、性能、可用性、部署复杂度和团队技术栈。例如，对性能要求极高且允许偶尔脑裂时可选用Redis；对强一致性有严格要求时可选ZooKeeper或Etcd；若系统已基于数据库且锁竞争不激烈，用数据库实现最简捷。",
+  "difficulty": 2,
+  "tags": [
+    "计算机",
+    "分布式系统",
+    "分布式锁",
+    "Redis",
+    "场景设计"
+  ],
+  "viewCount": 3207,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb0"
+  },
+  "id": "q_redis_001",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "对 Redisson 分布式锁了解多少？（Java）",
+  "options": [],
+  "answer": "Redisson 作为 Redis 官方推荐的 Java 客户端之一，提供了完整的分布式锁实现方案。它不仅封装了基础的分布式锁功能，还针对各种复杂业务场景提供了专业级的解决方案，它的主要特点是使用简单、功能完善、性能高效。\n\nRedisson 分布式锁的设计遵循 Java 锁规范，实现了 java.util.concurrent.locks.Lock 接口，使得开发者可以像使用本地锁一样使用分布式锁，大大降低了分布式的开发门槛。\n\n在架构设计上，Redisson 采用 Netty 作为网络通信框架，通过高效的异步 IO 模型实现与 Redis 服务器的交互。其锁实现基于 Redis 的原子操作和 Lua 脚本，确保了在高并发场景下的数据一致性和系统可靠性。\n\nRedisson 还内置了连接池管理、故障转移、负载均衡等企业级特性，使其成为生产环境中分布式锁的首选方案。",
+  "analysis": "这个问题主要考察对Redisson这个Redis Java客户端在分布式锁方面实现的理解。一个好的回答应该涵盖其定位（官方推荐）、特点（易用、功能全）、设计原则（遵循Java锁接口降低门槛）、技术实现（基于Netty、原子操作、Lua脚本）以及企业级特性。这体现了对生产级工具选型的深入理解。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "分布式锁",
+    "Redisson",
+    "Java",
+    "中间件"
+  ],
+  "viewCount": 2313,
+  "likeCount": 1,
+  "collectCount": 1,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb1"
+  },
+  "id": "q_redis_002",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "分布式锁的实现要点是什么？",
+  "options": [],
+  "answer": "分布式锁的实现需要考虑很多细节，这些细节直接影响到锁的可靠性和性能。\n\n在加锁机制方面，我们使用SET命令的NX选项来实现互斥，同时设置过期时间防止死锁，并使用唯一标识作为value来识别锁的持有者。加锁命令必须是原子的，不能分开执行，这确保了锁的可靠性。\n\n在解锁机制方面，我们需要验证锁的持有者身份，确保只有锁的持有者才能释放锁。删除锁的操作必须是原子的，这通常通过Lua脚本来实现。同时，我们还需要处理锁已过期的情况，确保系统的稳定性。\n\n对于长时间运行的任务，我们还需要考虑实现锁的续期机制。这通常通过守护线程来实现，定期检查锁的状态，在锁即将过期时自动续期，任务完成时停止续期。这种机制确保了长时间任务的正常执行。",
+  "analysis": "这个问题考察分布式锁的核心实现机制。回答应结构化地分为加锁、解锁、续期三个核心环节。加锁要点包括互斥性、防死锁、持有者标识和原子性；解锁要点包括身份验证和原子操作；续期机制是针对长任务场景的优化。理解这些要点是设计和评估分布式锁方案的基础。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "分布式锁",
+    "场景设计"
+  ],
+  "viewCount": 3039,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb2"
+  },
+  "id": "q_redis_003",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "基于Redis实现分布式锁有什么优缺点？",
+  "options": [],
+  "answer": "Redis实现分布式锁的主要优点在于其性能高效、实现简单和被业界成熟应用。但是也有其局限性，首先是Redis的可用性直接影响到锁的可靠性，如果Redis服务出现故障，可能会导致锁服务不可用，虽然Redis提供了持久化机制，但在极端情况下，如Redis突然崩溃，可能会导致锁信息的丢失，从而引发锁失效的问题。",
+  "analysis": "此问题考察对Redis分布式锁方案的客观评价能力。优点应从性能、易用性、生态成熟度角度阐述；缺点（局限性）则应聚焦于其作为CP系统在一致性（可用性依赖、极端情况数据丢失）方面的潜在风险，这是技术选型时的关键权衡点。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "分布式锁",
+    "场景设计"
+  ],
+  "viewCount": 1945,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb3"
+  },
+  "id": "q_redis_004",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "介绍下 Redis 的 LRU 回收算法",
+  "options": [],
+  "answer": "Redis中的LRU（Least Recently Used）算法用于判断哪些key应该被优先淘汰，但Redis并不实现严格的LRU算法。\n\n传统LRU算法需要为每个key维护精确的访问时间顺序，一般是通过链表或红黑树实现，但这在Redis中是不可接受的，因为Redis是内存数据库，额外维护链表结构会显著增加内存占用。\n\n所以Redis使用了一种近似算法，以降低内存消耗和性能开销，并通过版本迭代优化，实际效果和严格LRU算法很接近。",
+  "analysis": "此题考察对Redis内存淘汰策略底层实现的了解。关键点在于指出Redis LRU是“近似”实现，并理解其背后的设计取舍：为了极致的内存效率（Redis的核心目标）而牺牲了算法精度。这体现了工程上典型的权衡思维。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "LRU",
+    "内存管理"
+  ],
+  "viewCount": 1362,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb4"
+  },
+  "id": "q_redis_005",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊Cache-Aside、Read Through、Write Through、Write Behind四种缓存模式？",
+  "options": [],
+  "answer": "缓存一般有如下几种模式:\nCache-Aside Pattern:旁路缓存模式\nRead Through Cache Pattern:读穿透模式\nWrite Through Cache Pattern:写穿透模式\nWrite Behind Pattern:又叫Write Back,异步缓存写入模式\n\nCache-Aside是最常用的缓存模式，应用程序直接管理缓存和数据库的交互，读取时先查缓存，未命中则查库回填，写入时先更新数据库再删除缓存，保证最终一致性但需处理并发问题。\nRead-Through将缓存逻辑抽象到数据访问层，应用程序只需调用统一接口，由服务自动处理缓存加载，简化了业务代码但增加了调用开销。\nWrite-Through在写入时同步更新数据库和缓存，确保强一致性但写入性能较低，适合金融等高一致性场景。\nWrite-Behind采用异步持久化策略，先更新缓存后批量写库，大幅提升吞吐量但存在数据丢失风险，适合允许短暂不一致的高并发写入场景。\n\n四种模式本质是在性能与一致性之间权衡，实际系统中Cache Aside最常用。选择时需根据业务对延迟、一致性和可靠性的要求综合判断。",
+  "analysis": "本题是经典的缓存模式综述题。优秀的回答应能清晰定义四种模式，并准确对比其核心流程、优缺点及适用场景。最终要提炼出“性能与一致性权衡”这一本质，并指出Cache-Aside的普适性，展现出对缓存架构设计的系统性理解。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "缓存",
+    "架构模式"
+  ],
+  "viewCount": 1233,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb5"
+  },
+  "id": "q_redis_006",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊Redis集群模式",
+  "options": [],
+  "answer": "Redis 集群模式是 Redis 官方提供的分布式解决方案，通过分片将数据分散到多个节点，解决单机容量和性能瓶颈。\n集群通常由 6 个节点组成(3主3从)，每个主节点负责一部分哈希槽(共 16384个)，从节点作为主节点的备份。节点间通过 Gossip 协议通信，监测健康状态。\n当主节点故障时，其从节点会自动晋升为主节点，实现高可用。客户端可连接任意节点访问数据，集群会自动路由请求。这种模式兼顾了扩展性与可靠性，适合大规模数据存储场景。",
+  "analysis": "此题考察对Redis核心分布式架构的理解。回答应涵盖集群模式的目的（分片扩容）、核心架构（多主多从、哈希槽分片）、通信机制（Gossip协议）和高可用流程（故障转移）。明确主从数量、哈希槽总数等关键数字能体现掌握的深度。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "集群",
+    "分布式"
+  ],
+  "viewCount": 1436,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb6"
+  },
+  "id": "q_redis_007",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "聊聊Redis主从模式",
+  "options": [],
+  "answer": "Redis 主从模式是一种数据复制机制，通过主节点（Master）与从节点（Slave）的角色分工实现数据备份与读写分离。\n主节点负责处理写操作并记录操作日志，从节点通过复制主节点数据实现备份，同时分担读请求压力。\n工作流程为:从节点启动后向主节点发送同步请求，主节点生成RDB 快照并发送给从节点，后续通过增量复制同步新操作。\n该模式提升了系统可用性，主节点故障时可手动将从节点切换为主节点;也优化了性能，读请求分散到从节点。\n但需注意，主从模式不具备自动故障转移能力，需配合哨兵模式或集群实现高可用。",
+  "analysis": "此题考察Redis基础复制与高可用架构的入门知识。回答需清晰说明主从的角色（写主读从）、数据同步机制（全量RDB+增量命令）、以及该模式的核心价值（数据备份、读写分离）和局限性（手动故障转移）。理解主从是更高级模式（哨兵、集群）的基础很重要。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "主从复制",
+    "高可用"
+  ],
+  "viewCount": 1142,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb7"
+  },
+  "id": "q_redis_008",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "如何为Redis分布式锁设置合理的超时时间？",
+  "options": [],
+  "answer": "主要就是根据业务时间来做主要评估，其次是网络延迟等交互消耗，我们可以抽象出一个分布式锁超时时间的黄金法则是:业务最大执行时间+网络延迟+缓冲时间。\n比如业务最大执行时间是3s，网络延迟为200毫秒，多给1s缓冲，则超时时间可设置为4.2秒，向上取整为5秒。",
+  "analysis": "这是一个非常实用的工程问题。设置超时时间需要在防止锁过早释放（导致数据不一致）和避免死锁之间取得平衡。给出的“黄金法则”很经典：以业务最大耗时为基础，加上网络开销和预留缓冲。最终向上取整是一个好习惯。这体现了对分布式系统不确定性的设计考量。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "分布式锁",
+    "场景设计"
+  ],
+  "viewCount": 1282,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb8"
+  },
+  "id": "q_redis_009",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "哨兵模式是什么，解决了什么问题？",
+  "options": [],
+  "answer": "在Redis的高可用架构中，哨兵(Sentinel)是解决主从模式痛点的核心组件。它不仅能监控集群状态，更能在主节点故障时自动完成故障转移，让Redis集群从“半自动”高可用升级为“全自动”。",
+  "analysis": "此题精准地问到了哨兵模式的核心价值。主从模式提供了数据复制和读写分离，但故障时需要人工干预。哨兵模式通过自动化的监控、发现和故障转移，补全了高可用拼图中“自动恢复”的这一关键环节。回答应强调其从“半自动”到“全自动”的升级作用。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "哨兵模式",
+    "高可用"
+  ],
+  "viewCount": 1093,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fef85a8b7f4dfbb6feb9"
+  },
+  "id": "q_redis_010",
+  "courseId": "redis_advanced_201",
+  "type": "SHORT_ANSWER",
+  "content": "什么是LFU算法，为什么Redis要引入LFU？",
+  "options": [],
+  "answer": "LFU（Least Frequently Used）是一种淘汰最少访问次数的数据的算法。Redis引入LFU，是为了弥补LRU无法识别热点数据频率的短板，防止高频数据因最近未访问而被淘汰。",
+  "analysis": "此题考察对Redis不同淘汰策略的理解。LRU（最近最少使用）只关注访问时间，可能会误伤访问频率高但最近没被访问的数据。LFU（最不经常使用）通过统计访问频率，能更好地保护真正的热点数据。Redis引入LFU是为了提供更精细、更符合某些业务场景（如热点缓存）的内存淘汰策略。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "LFU",
+    "内存管理",
+    "缓存算法"
+  ],
+  "viewCount": 867,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ff7d5a8b7f4dfbb6feba"
+  },
+  "id": "q_redis_101",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "什么是大key问题？",
+  "options": [],
+  "answer": "大Key是指在Redis中，存储了大量数据的Key。具体来说，大Key通常包含非常大的Value值，例如一个巨大的字符串、列表、哈希表或集合等。这些Key占用的内存资源较多，可能会对系统的性能和稳定性造成影响。\n\n大Key会导致这些问题：\n1. 内存占用过高：大Key会占用大量的内存空间，可能导致缓存系统内存不足，进而引发性能问题或OOM（Out of Memory）。\n2. 删除或操作耗时：当删除大Key或对其进行操作（如遍历、更新）时，可能会阻塞主线程，导致Redis响应变慢甚至无响应。\n3. 网络传输压力：如果需要将大Key的数据从缓存中读取到应用层，可能会占用较多的网络带宽，增加延迟。",
+  "analysis": "此题考察对Redis性能瓶颈中“大Key”概念的全面理解。回答不仅需要定义大Key（即包含超大Value的任何数据结构），更重要的是要清晰阐述其带来的三大负面影响：内存压力、操作阻塞和网络开销。理解大Key问题是进行Redis容量规划、性能优化和故障排查的基础。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "性能优化",
+    "大Key",
+    "内存管理"
+  ],
+  "viewCount": 2308,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ff7d5a8b7f4dfbb6febb"
+  },
+  "id": "q_redis_102",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "什么是缓存？有什么价值？",
+  "options": [],
+  "answer": "缓存是一种提高数据读取性能的技术，它通过将数据存储在高速存储设备中，减少对低速存储设备的访问，从而提高系统的响应速度。在计算机系统中，缓存通常用于存储频繁访问的数据，以减少对主存储器的访问次数。它的核心价值在于3点：\n1. 在性能方面，缓存通过减少对慢速存储的访问，显著提升了系统的响应速度。\n2. 在系统负载方面，缓存起到了重要的分流作用。\n3. 在成本方面，缓存的使用可以带来显著的经济效益。",
+  "analysis": "这是一个计算机体系结构的基础概念题。优秀的回答应先给出“缓存”的准确定义（高速存储、加速访问），然后从性能（速度）、架构（分流减压）和商业（成本效益）三个维度阐述其核心价值。这体现了对缓存技术“为什么重要”的深层次理解，而不仅仅是“是什么”。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "缓存",
+    "计算机基础",
+    "性能优化"
+  ],
+  "viewCount": 1250,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ff7d5a8b7f4dfbb6febc"
+  },
+  "id": "q_redis_103",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "什么是缓存穿透？如何解决？",
+  "options": [],
+  "answer": "缓存穿透是指查询一个不存在的数据，由于缓存中没有，所以每次请求都会打到数据库上，导致数据库压力过大。解决方案包括：使用布隆过滤器、缓存空值、参数校验等。",
+  "analysis": "此题考察对“缓存穿透”这一典型缓存问题的理解。关键点是“查询不存在的数据”导致缓存层形同虚设，压力直达数据库。回答需简明扼要，解决方案中“布隆过滤器”用于预先判断数据是否存在，“缓存空值”是针对同一不存在数据的重复查询，“参数校验”则是在入口拦截非法请求。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "缓存穿透",
+    "布隆过滤器",
+    "性能问题"
+  ],
+  "viewCount": 1608,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0ff7d5a8b7f4dfbb6febd"
+  },
+  "id": "q_redis_104",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "什么是缓存击穿？如何解决？",
+  "options": [],
+  "answer": "缓存击穿是一个典型的高并发问题，它的特点是大量请求同时访问同一个热点数据。当这个热点数据的缓存过期时，所有请求都会同时去查询数据库，导致数据库压力瞬间增大。\n\n解决缓存击穿的解决思路通常有三种，可以单独使用，也可以结合使用。\n1. 避免大量请求同时访问数据库。互斥锁是一个常用的解决方案，当缓存失效时，第一个请求获取锁并去数据库查询数据，其他请求等待或返回默认值。这样可以有效控制并发访问数据库的请求数量。\n2. 热点数据永不过期。对于特别重要的热点数据，我们可以设置永不过期，通过后台定时任务来更新缓存。这样可以避免缓存失效导致的并发问题，同时保证数据的及时更新。\n3. 提前更新缓存。我们可以在缓存即将过期时，提前异步更新缓存。这样即使缓存过期，新的缓存数据也已经准备好了，可以避免大量请求同时访问数据库。",
+  "analysis": "此题考察对“缓存击穿”的定义和解决方案的掌握。回答需清晰指出其核心特征：“单个热点Key过期”引发“瞬时高并发数据库查询”。解决方案部分，三种思路逻辑递进：互斥锁是“硬扛”方案，保证一致性但可能阻塞；永不过期是“规避”方案，适用于可预知的热点；提前更新是“预判”方案，平滑过渡。理解不同方案的适用场景是关键。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "缓存击穿",
+    "热点数据",
+    "高并发",
+    "互斥锁"
+  ],
+  "viewCount": 1386,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6febe"
+  },
+  "id": "q_redis_201",
+  "courseId": "redis_internal_201",
+  "type": "SHORT_ANSWER",
+  "content": "一个数据在 HashTable 中的存储位置，是怎么计算的？",
+  "options": [],
+  "answer": "Redis 会先用 MurmurHash 算法计算 key 的哈希值，再与掩码（size-1）做与运算，得到在哈希表中的索引位置。",
+  "analysis": "此题考察对Redis字典（Dict）底层实现的核心细节。回答需明确指出两个关键步骤：1. 使用高效的MurmurHash算法计算key的哈希值；2. 通过哈希值与（表大小-1）的位与（&）运算来确定数组下标。这体现了哈希表实现中“计算哈希-取模定位”的通用原理。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "哈希表",
+    "MurmurHash"
+  ],
+  "viewCount": 607,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6febf"
+  },
+  "id": "q_redis_202",
+  "courseId": "redis_internal_201",
+  "type": "SHORT_ANSWER",
+  "content": "怎么用Redis实现可重入的分布式锁？",
+  "options": [],
+  "answer": "可重入锁的核心是计数，即额外维护一个计数器，记录锁的重入次数，我们拿加锁流程举例，即先尝试Set命令（结合NX参数），如果不存在就Set成功，存在的话则查询是否是自己的id，是的话就增加计数，解锁也是一个思路，加锁解锁都需要用LUA保证原子性。",
+  "analysis": "此题考察对分布式锁高级特性“可重入性”的实现。关键在于理解“可重入”的本质是同一线程/客户端可多次获取同一把锁，因此需要一个计数器。回答需清晰地描述基于Redis SETNX的加锁、检查持有者、递增计数器的流程，并强调使用Lua脚本保证“检查-更新”操作的原子性，这是实现正确性的核心。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "分布式锁",
+    "可重入锁",
+    "Lua",
+    "场景设计"
+  ],
+  "viewCount": 918,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec0"
+  },
+  "id": "q_redis_203",
+  "courseId": "redis_internal_201",
+  "type": "SHORT_ANSWER",
+  "content": "AOF rewrite机制你有了解过吗？",
+  "options": [],
+  "answer": "Redis的AOF持久化机制采用追加写入方式，这自然会引发文件不断增大的问题。为了解决这个痛点，Redis设计了一套智能的重写机制：\n当AOF文件超过设定阈值时，Redis会巧妙地fork一个子进程来执行重写任务。这个重写过程不是简单地压缩现有文件，而是重新构建：子进程会扫描当前数据库状态，将每个键的最新值直接转化为写入命令，生成一个全新的、精简的AOF文件。比如某个键被多次修改，新文件只会保留最终状态的写入命令。\n为了保证重写期间的数据完整性，Redis采用了双缓冲策略：主进程不仅继续将新命令写入原有AOF缓冲区，还会同步记录到专门的AOF重写缓冲区。当子进程完成新文件构建后，Redis会先将重写缓冲区的内容追加到新文件，然后通过原子替换操作将旧文件替换为这个优化后的新版本。这种设计既确保了数据安全，又避免了服务中断，展现了Redis在工程实现上的精妙考量。",
+  "analysis": "这是一个对Redis核心持久化机制AOF及其优化策略“重写”的深入考察。回答应结构化地解释：1. 触发原因（文件膨胀）；2. 核心过程（fork子进程、扫描内存生成新文件）；3. 关键优化（双缓冲区保证数据不丢失、原子替换保证服务不间断）。理解AOF重写机制是评估Redis数据安全性和性能开销的重要基础。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "持久化",
+    "AOF",
+    "Rewrite",
+    "后台进程"
+  ],
+  "viewCount": 613,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec1"
+  },
+  "id": "q_redis_204",
+  "courseId": "redis_internal_201",
+  "type": "SHORT_ANSWER",
+  "content": "AOF重写你觉得有什么不足之处，7.0版本又是如何改进的？",
+  "options": [],
+  "answer": "AOF重写机制在7.0之前确实存在几个明显痛点：首先，重写期间主进程需要fork子进程，在数据量大的场景下fork操作可能造成短暂阻塞；其次，重写过程中新写入的命令需要同时写入旧AOF文件和新AOF缓冲区，导致双倍写入开销；最重要的是，如果重写中途发生崩溃，可能面临数据丢失风险。Redis 7.0通过MP-AOF机制巧妙解决了这些问题：将AOF拆分为BASE和INCR文件，重写时子进程专心生成BASE文件，主进程则实时记录增量命令到INCR文件，通过manifest文件实现原子切换。这种设计不仅避免了阻塞，还确保了任何时刻都有一组完整的AOF文件可用，大幅提升了可靠性和性能。",
+  "analysis": "此题考察对Redis AOF重写机制演进的理解，不仅要知道7.0前的缺点，更要掌握7.0的MP-AOF改进方案。回答需清晰对比：7.0前的问题（fork阻塞、双写开销、崩溃丢数据）与7.0的解决方案（文件拆分、主从进程分工、manifest原子切换）。这体现了对数据库系统“持续优化以解决生产环境痛点”的工程思维的把握。",
+  "difficulty": 3,
+  "tags": [
+    "Redis",
+    "持久化",
+    "AOF",
+    "MP-AOF",
+    "版本特性"
+  ],
+  "viewCount": 583,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec2"
+  },
+  "id": "q_redis_205",
+  "courseId": "redis_internal_201",
+  "type": "SHORT_ANSWER",
+  "content": "Redis 6.0之后引入了多线程，你知道为什么吗？",
+  "options": [],
+  "answer": "Redis 6.0 引入多线程主要是为了解决网络IO瓶颈。在高并发场景下，单线程处理网络读写成为性能瓶颈，通过多线程处理网络IO，从socket读和从socket发返回包这些是由I/O子线程负责，这样可以充分利用多核CPU，提升整体性能。\n值得一提的是，具体命令的执行还是主线程单线程执行，这是为了尽可能保持Redis代码的极致简洁、也为了兼容之前的版本，实际上，即使只在关键的小范围引入了多线程，但是依然引入了更多的复杂度，可想而知，要是全部处理流程都变为多线程，那将真的是翻天地覆的改变。",
+  "analysis": "此题考察对Redis核心架构演进的深刻理解。关键点在于：Redis 6.0引入多线程是为了解决“网络I/O”瓶颈，而非“命令执行”瓶颈。回答需明确区分“I/O多线程化”与“命令执行仍保持单线程”的设计权衡，这体现了Redis在追求性能与保持架构简洁、稳定之间做出的精妙平衡。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "多线程",
+    "网络IO",
+    "性能优化",
+    "架构"
+  ],
+  "viewCount": 555,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec3"
+  },
+  "id": "q_redis_206",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "Hash 的编码方式是什么？",
+  "options": [],
+  "answer": "Hash 底层有两种编码方式：ziplist 和 hashtable。当 field 和 value 都小于 64 字节，且数量不超过 512 时，用 ziplist；否则用 hashtable。",
+  "analysis": "此题考察Redis Hash对象底层实现的内存优化策略。回答需准确指出两种编码方式及其切换的阈值条件（元素大小、数量）。这体现了Redis“为不同场景自动选择最节省内存的存储结构”的核心设计思想，理解这一点对优化Redis内存使用至关重要。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "Hash",
+    "编码",
+    "ziplist",
+    "hashtable"
+  ],
+  "viewCount": 590,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec4"
+  },
+  "id": "q_redis_207",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "HashTable 怎么扩容缩容？",
+  "options": [],
+  "answer": "通过渐进式 rehash 实现。Redis 会新建一个更大的哈希表，每次对原表执行操作时，顺带迁移一点旧数据，直到完成整体迁移。缩容过程和扩容一样，使用渐进式 rehash。区别在于新表大小通常是当前 used 数量的最小 2 次幂。",
+  "analysis": "此题考察Redis字典（Dict）动态调整大小的核心机制。回答要点是“渐进式rehash”，并解释其过程：新建表、分批迁移、读写请求协助触发。同时需指出缩容与扩容的逻辑相同，仅目标大小计算方式有异（缩容时按实际使用量计算）。理解此机制是理解Redis高性能、不阻塞服务的关键。",
+  "difficulty": 3,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "哈希表",
+    "渐进式rehash",
+    "扩容",
+    "缩容"
+  ],
+  "viewCount": 583,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec5"
+  },
+  "id": "q_redis_208",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "LINKEDLIST 编码下，查询节点个数的时间复杂度是多少？",
+  "options": [],
+  "answer": "是 O(1)。linkedlist 的表头结构中包含一个字段专门记录节点总数，直接读取即可。",
+  "analysis": "此题看似考察时间复杂度，实则考察对Redis底层数据结构实现的了解。对于LINKEDLIST编码的List，其时间复杂度是O(1)而非遍历的O(N)，因为它在表头维护了一个长度计数器。这体现了Redis在实现常见数据结构时所做的性能优化。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "链表",
+    "时间复杂度"
+  ],
+  "viewCount": 426,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec6"
+  },
+  "id": "q_redis_209",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "List 对象底层编码方式是什么？",
+  "options": [],
+  "answer": "早期 Redis 版本使用 ziplist 或 linkedlist 编码。Redis 3.2 之后统一改为 quicklist，Redis 7.0 进一步替换为 listpack。",
+  "analysis": "此题考察Redis List数据结构底层实现的演进历史。回答需清晰列出三个关键版本节点及其对应的编码方式。这有助于理解Redis在追求内存效率（ziplist）、性能（quicklist结合了ziplist和linkedlist的优点）和稳定性（listpack解决级联更新问题）上的持续演进。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "List",
+    "编码",
+    "quicklist",
+    "listpack"
+  ],
+  "viewCount": 516,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d0fff75a8b7f4dfbb6fec7"
+  },
+  "id": "q_redis_210",
+  "courseId": "redis_basics_101",
+  "type": "SHORT_ANSWER",
+  "content": "RDB和AOF的优缺点对比？",
+  "options": [],
+  "answer": "体积小、恢复快、对性能影响小。特别适合冷备份和容灾恢复场景。",
+  "analysis": "此题考察对Redis两种主要持久化方式的核心特点对比。给出的回答简洁地概括了RDB的优点。一个更全面的对比应补充：RDB的缺点是可能丢失最后一次快照后的数据，且fork子进程在数据量大时可能阻塞；AOF的优点是数据安全性高（可配置同步频率），缺点是文件体积大、恢复慢。理解这些差异是制定数据持久化策略的基础。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "持久化",
+    "RDB",
+    "AOF",
+    "备份恢复"
+  ],
+  "viewCount": 535,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fec8"
+  },
+  "id": "q_redis_301",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis持久化有哪几种方式？",
+  "options": [],
+  "answer": "主要有两种：RDB 快照和 AOF 日志。RDB 是周期性持久化快照，AOF 是按写操作记录日志，支持重放恢复。RDB和AOF的本质区别在于持久化方式的不同。RDB采用快照方式进行持久化，而AOF则是通过追加日志文件的方式实现持久化。这种本质区别导致了它们在文件类型、恢复速度、安全性等方面存在差异。",
+  "analysis": "此题考察对Redis两种核心持久化机制的理解。回答需明确区分RDB（周期快照）和AOF（操作日志）两种方式，并指出它们本质上的差异决定了其在文件类型、恢复速度、数据安全等方面的不同特性。这是Redis数据可靠性设计的基础。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "持久化",
+    "RDB",
+    "AOF"
+  ],
+  "viewCount": 560,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fec9"
+  },
+  "id": "q_redis_302",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis是怎么删除过期key的？",
+  "options": [],
+  "answer": "Redis 采用的是'惰性删除 + 定期删除'的组合策略。在访问 key 时才会检查是否过期并删除，这是惰性删除；而定期删除则是 Redis 每隔一段时间主动扫描一部分 key，发现过期就清除，从而避免内存泄露。",
+  "analysis": "此题考察Redis过期键的清除机制。回答需清晰说明两种策略的配合：惰性删除（访问时检查）作为被动策略，定期删除（主动扫描）作为主动策略。这种组合设计既避免了遍历所有键的性能开销，又防止了内存泄漏，体现了Redis在内存管理上的权衡。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "内存管理",
+    "过期键",
+    "惰性删除",
+    "定期删除"
+  ],
+  "viewCount": 599,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6feca"
+  },
+  "id": "q_redis_303",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis为什么选择单线程做核心处理？",
+  "options": [],
+  "answer": "Redis 选择单线程处理核心命令，主要基于三点考虑：内存操作极快，瓶颈在 IO；单线程模型简单可靠；事务和 Lua 脚本需要强一致性。这种设计避免了多线程的复杂性；3.通过I/O复用进一步保证了性能。",
+  "analysis": "此题考察对Redis核心架构设计的理解。回答需从性能瓶颈（内存操作快，IO是瓶颈）、系统可靠性（单线程简单）和数据一致性（事务、Lua脚本需求）三个维度解释。同时，理解I/O多路复用技术是单线程仍能保持高性能的关键，这体现了Redis在架构设计上的精妙取舍。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "单线程",
+    "架构设计",
+    "I/O复用",
+    "性能优化"
+  ],
+  "viewCount": 542,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fecb"
+  },
+  "id": "q_redis_304",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis有几种内存回收策略？",
+  "options": [],
+  "answer": "Redis 提供了多达 8 种内存淘汰策略，核心是围绕'是否淘汰数据'以及'优先淘汰什么类型的数据'展开，可按需配置。默认策略是 noeviction，即写入超出内存时直接返回错误。",
+  "analysis": "此题考察Redis内存淘汰策略的种类和配置思路。回答需明确策略数量（8种），并指出其设计核心是围绕两个问题：何时淘汰（内存不足时）和淘汰什么（基于不同算法）。默认的noeviction策略最为保守，保证了数据不丢失但可能影响写入可用性，理解这点对生产环境调优很重要。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "内存管理",
+    "淘汰策略",
+    "noeviction"
+  ],
+  "viewCount": 570,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fecc"
+  },
+  "id": "q_redis_305",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis有哪些数据类型？",
+  "options": [],
+  "answer": "Redis的数据类型是用户直接使用的接口，也就是我们直接去交互的对象。Redis支持五大常见数据类型：String、Hash、List、Set、ZSet。此外还包括 Bitmap、HyperLogLog、Geo 和 Stream，这些适用于更专业的统计、地理和消息队列场景。",
+  "analysis": "此题全面考察Redis支持的数据结构。回答应分为两部分：首先是五大基础类型（String, Hash, List, Set, ZSet），这是日常开发中最常用的；其次是四种高级类型（Bitmap, HyperLogLog, Geo, Stream），它们针对特定场景优化。理解不同类型的特点和适用场景是高效使用Redis的关键。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "数据类型",
+    "String",
+    "Hash",
+    "List",
+    "Set",
+    "ZSet",
+    "Bitmap",
+    "HyperLogLog",
+    "Geo",
+    "Stream"
+  ],
+  "viewCount": 697,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fecd"
+  },
+  "id": "q_redis_306",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis字符串是怎么实现的？",
+  "options": [],
+  "answer": "Redis 的字符串对象底层使用 SDS 实现，根据数据内容选择 INT、EMBSTR 或 RAW 三种编码方式。5.0.5 版本中，字符串长度 ≤44 字节时采用 EMBSTR。",
+  "analysis": "此题考察Redis字符串的内部实现细节。回答需明确指出三个关键点：底层数据结构（SDS）、三种编码方式（INT, EMBSTR, RAW）以及编码切换的阈值（≤44字节用EMBSTR）。这体现了Redis为不同类型和长度的字符串自动选择最优存储格式的内存优化思想。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "字符串",
+    "SDS",
+    "编码",
+    "EMBSTR",
+    "RAW"
+  ],
+  "viewCount": 560,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fece"
+  },
+  "id": "q_redis_307",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis管道有什么用？",
+  "options": [],
+  "answer": "管道技术是客户端提供的一种批处理技术，用于一次处理多个Redis命令，从而提高整个交互的性能。Pipeline的本质是，是将请求在客户端打包，然后一次发送给服务端，服务端处理完成之后，会将结果存起来，等Pipeline中所有命令都完成了，再一起回包，这样可以节约很多网络交互的时间。但使用管道技术也要注意避免发送的命令过大，或管道内的数据太多而导致的网络阻塞。",
+  "analysis": "此题考察Redis Pipeline技术的工作原理和价值。回答需明确其定位（客户端批处理技术）、核心机制（打包发送、批量返回）和主要收益（减少网络往返延迟）。同时，必须提及使用注意事项（避免命令过大、防止网络阻塞），这体现了对技术两面性的理解。Pipeline是优化Redis批量操作性能的关键手段。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "Pipeline",
+    "性能优化",
+    "批处理",
+    "网络优化"
+  ],
+  "viewCount": 502,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fecf"
+  },
+  "id": "q_redis_308",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis和Memcached有哪些共同点和不同点？",
+  "options": [],
+  "answer": "Redis和Memcached都是高性能的内存缓存系统，但它们的定位和特性有所不同。Memcached专注于纯字符串缓存，在超高并发下性能优异，适合CDN、页面缓存等场景；而Redis则提供了更丰富的功能，包括持久化、多数据结构、事务等，适合排行榜、消息队列等复杂场景。",
+  "analysis": "此题考察对两种主流内存缓存系统的对比理解。回答应从共同点（内存缓存、高性能）出发，重点对比差异：Memcached专注于简单字符串缓存，追求极致性能；Redis提供丰富的数据结构、持久化等高级功能，适用场景更广。这种对比有助于在实际项目中做出正确的技术选型。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "Memcached",
+    "缓存",
+    "技术对比",
+    "选型"
+  ],
+  "viewCount": 430,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fed0"
+  },
+  "id": "q_redis_309",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis用AOF持久化时对过期键如何处理？",
+  "options": [],
+  "answer": "恢复时会恢复所有过期key，等待惰性删除或定期清理，写入时会记录EXPIRE命令，当此过期键被删除后，Redis会向AOF文件追加一条DEL命令来显式地删除该键值。重写阶段会对Redis中的键值对进行检查，已过期的键不会被保存到重写后的AOF文件中。",
+  "analysis": "此题深入考察AOF持久化与过期键处理的交互细节。回答需分三个阶段说明：1) 恢复时：加载所有键（包括过期键），依赖后续删除机制；2) 写入时：记录EXPIRE命令，删除时记录DEL命令；3) 重写时：过滤掉过期键。这体现了AOF保证数据一致性的精细设计。",
+  "difficulty": 3,
+  "tags": [
+    "Redis",
+    "持久化",
+    "AOF",
+    "过期键",
+    "数据一致性"
+  ],
+  "viewCount": 593,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d101075a8b7f4dfbb6fed1"
+  },
+  "id": "q_redis_310",
+  "courseId": "redis_fundamentals_101",
+  "type": "SHORT_ANSWER",
+  "content": "Redis用RDB持久化时对过期键会如何处理的？",
+  "options": [],
+  "answer": "RDB分为生成阶段和加载阶段，生成阶段会对key进行过期检查，过期的key不会保存到RDB文件中;加载阶段在载入RDB文件时，Redis会正常加载所有key及其TTL，而过期Key的删除，是由专门的数据清理机制来保证，和RDB无关。",
+  "analysis": "此题深入考察RDB持久化与过期键处理的交互细节。回答需明确两个阶段的不同处理：1) 生成阶段：进行过期检查，不保存过期键；2) 加载阶段：加载所有键（包括未过期的），过期清理由独立机制处理。这体现了RDB作为“快照”的特性，以及Redis将持久化与过期清理职责分离的设计。",
+  "difficulty": 3,
+  "tags": [
+    "Redis",
+    "持久化",
+    "RDB",
+    "过期键",
+    "快照"
+  ],
+  "viewCount": 546,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d1014d5a8b7f4dfbb6fed2"
+  },
+  "id": "q_redis_311",
+  "courseId": "redis_data_structures_101",
+  "type": "SHORT_ANSWER",
+  "content": "Set 编码方式是怎样的？",
+  "options": [],
+  "answer": "Set 底层有两种编码方式：intset 和 hashtable。当元素全是整数且数量≤512时，使用 intset；否则使用 hashtable。",
+  "analysis": "此题考察Redis Set数据结构的底层实现。回答需明确Set的两种编码方式及其切换条件：intset用于全整数且数量≤512的场景，hashtable用于其他场景。这体现了Redis根据数据特征自动选择最优存储策略的内存优化设计。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "Set",
+    "编码",
+    "intset",
+    "hashtable"
+  ],
+  "viewCount": 537,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d1014d5a8b7f4dfbb6fed3"
+  },
+  "id": "q_redis_312",
+  "courseId": "redis_data_structures_101",
+  "type": "SHORT_ANSWER",
+  "content": "String 可以有多大？浮点数在String是用什么表示？",
+  "options": [],
+  "answer": "String就是字符串，浮点数也是一种String，它是Redis中最基本的数据对象，最大为512MB，默认不建议频繁操作这么大的key。我们可以通过配置项proto-max-bulk-len来修改它，一般来说是不用主动修改的。",
+  "analysis": "此题考察Redis String类型的基础特性。回答需明确两点：1) String的最大容量是512MB，但实际操作大key存在性能风险；2) 浮点数在Redis中也是以String形式存储。了解这些基础限制对设计合理的键值存储方案很重要。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据类型",
+    "String",
+    "浮点数",
+    "容量限制"
+  ],
+  "viewCount": 491,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d1014d5a8b7f4dfbb6fed4"
+  },
+  "id": "q_redis_313",
+  "courseId": "redis_data_structures_101",
+  "type": "SHORT_ANSWER",
+  "content": "ZIPLIST 是怎么压缩数据的？",
+  "options": [],
+  "answer": "Ziplist 是一块连续内存区域，由多个 entry 组成，每个 entry 存放一个元素，并带有前一个元素的长度，用于支持双向遍历。",
+  "analysis": "此题考察Redis中重要的紧凑数据结构ziplist的工作原理。回答应强调其核心设计：连续内存布局、每个entry包含前驱长度信息以支持双向遍历。这种设计消除了指针开销，实现了极高的内存密度，是Redis内存优化的关键技术之一。",
+  "difficulty": 2,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "ziplist",
+    "内存压缩",
+    "连续内存"
+  ],
+  "viewCount": 591,
+  "likeCount": 0,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+},
+{
+  "_id": {
+    "$oid": "69d1014d5a8b7f4dfbb6fed5"
+  },
+  "id": "q_redis_314",
+  "courseId": "redis_data_structures_101",
+  "type": "SHORT_ANSWER",
+  "content": "ZSet 底层有几种编码方式？",
+  "options": [],
+  "answer": "ZSet 有两种编码方式:ziplist 和 skiplist+dict。当元素数量小于128 且每个成员长度小于 64 字节时，使用 ziplist; 否则使用跳表。",
+  "analysis": "此题考察Redis ZSet（有序集合）的底层实现。回答需明确两种编码方式及其切换条件：在小数据量（元素数<128）且元素值短（<64字节）时使用节省内存的ziplist，否则使用支持高效范围查询的skiplist+dict组合。这体现了Redis在内存效率与查询性能间的自动平衡。",
+  "difficulty": 1,
+  "tags": [
+    "Redis",
+    "数据结构",
+    "ZSet",
+    "编码",
+    "ziplist",
+    "skiplist"
+  ],
+  "viewCount": 340,
+  "likeCount": 1,
+  "collectCount": 0,
+  "status": 1,
+  "createdBy": "system",
+  "createTime": "2026-04-04T10:00:00Z",
+  "updateTime": "2026-04-04T10:00:00Z"
+}]

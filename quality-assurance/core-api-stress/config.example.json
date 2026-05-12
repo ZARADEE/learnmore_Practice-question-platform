@@ -1,0 +1,15 @@
+{
+  "baseUrl": "http://localhost:8080",
+  "admin": {
+    "username": "admin",
+    "password": "123456"
+  },
+  "student": {
+    "username": "student",
+    "password": "12345678"
+  },
+  "qaCourse": {
+    "name": "QA Core Flow Course",
+    "code": "QA101"
+  }
+}

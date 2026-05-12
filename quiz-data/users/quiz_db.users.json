@@ -1,0 +1,40 @@
+[{
+  "_id": {
+    "$oid": "69ca9c7833e9aa79fa2829de"
+  },
+  "username": "admin",
+  "password": "$2a$10$PfKdKvOTeLQcJ3VO7pdXd.hRwFzDfz.DumvH5k4C1jP4JJ.d60uTi",
+  "realName": "文昊",
+  "email": "k88to372@foxmail.com",
+  "role": "ADMIN",
+  "avatar": "/avatars/default.png",
+  "courses": [],
+  "status": "ACTIVE",
+  "createdAt": {
+    "$date": "2026-03-30T15:53:28.104Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-30T15:53:28.104Z"
+  },
+  "_class": "com.quiz.user.entity.User"
+},
+{
+  "_id": {
+    "$oid": "69cb314e1b4bc5554c11505b"
+  },
+  "username": "student",
+  "password": "$2a$10$Z6zEMnyutqgrJCi3qng7Z.Gq3ZX7qyrw/4/Std2f85eg1lPZ.m2oW",
+  "realName": "学生",
+  "email": "student@quiz.com",
+  "role": "STUDENT",
+  "avatar": "/avatars/default.png",
+  "courses": [],
+  "status": "ACTIVE",
+  "createdAt": {
+    "$date": "2026-03-31T02:28:30.221Z"
+  },
+  "updatedAt": {
+    "$date": "2026-03-31T02:28:30.221Z"
+  },
+  "_class": "com.quiz.user.entity.User"
+}]

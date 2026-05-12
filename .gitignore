@@ -1,0 +1,35 @@
+# Java / Maven build output
+target/
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+.m2/
+.m2repo/
+dependency-reduced-pom.xml
+release.properties
+
+# IDE
+/.idea/
+*.iml
+*.iws
+*.ipr
+/.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Node / frontend build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+.vite/

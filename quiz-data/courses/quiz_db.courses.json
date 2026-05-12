@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "computer_science_101",
+    "name": "Computer Science",
+    "code": "CS101",
+    "description": "计算机科学基础课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "java_basic_course_001",
+    "name": "Java Basic Course",
+    "code": "JAVA001",
+    "description": "Java 基础课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "miscellaneous_bank",
+    "name": "Miscellaneous Bank",
+    "code": "MISC001",
+    "description": "杂项题库",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "political_history_101",
+    "name": "Political History",
+    "code": "POLHIST101",
+    "description": "政治历史课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "political_science_101",
+    "name": "Political Science",
+    "code": "POLSCI101",
+    "description": "政治学课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "redis_advanced_201",
+    "name": "Redis Advanced",
+    "code": "REDIS201",
+    "description": "Redis 高级课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "redis_basics_101",
+    "name": "Redis Basics",
+    "code": "REDIS101",
+    "description": "Redis 基础课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "redis_data_structures_101",
+    "name": "Redis Data Structures",
+    "code": "REDISDS101",
+    "description": "Redis 数据结构课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "redis_fundamentals_101",
+    "name": "Redis Fundamentals",
+    "code": "REDISFUND101",
+    "description": "Redis 原理课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  },
+  {
+    "_id": "redis_internal_201",
+    "name": "Redis Internal",
+    "code": "REDISINT201",
+    "description": "Redis 内部机制课程",
+    "status": "ACTIVE",
+    "tags": ["manual-added"],
+    "createdAt": {
+      "$date": "2026-05-10T10:00:00.000Z"
+    },
+    "_class": "com.quiz.course.entity.Course"
+  }
+]
